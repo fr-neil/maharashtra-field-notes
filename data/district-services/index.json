@@ -1,46 +1,46 @@
 {
   "meta": {
     "title": "Official Maharashtra district services and notices",
-    "retrievedAt": "2026-12-15T13:07:19.532698Z",
+    "retrievedAt": "2026-12-16T06:50:04.231650Z",
     "directorySourceUrl": "https://maharashtra.s3waas.gov.in/",
     "directoryFinalUrl": "https://maharashtra.s3waas.gov.in/",
     "directorySha256": "1a243cee936e59ee9323012d7647226fdc4401d038d279eb9dfd9aa2c6c24c55",
     "expectedDistrictCount": 36,
     "districtCount": 36,
     "contactCount": 125,
-    "noticeCount": 57,
+    "noticeCount": 55,
     "districtsWithContacts": 36,
-    "districtsWithNotices": 25,
+    "districtsWithNotices": 24,
     "refreshMethod": "Public official HTML; no authenticated REST or RSS dependency",
     "recommendedRefresh": "daily",
     "dateSemantics": "startDate/endDate are website listing dates, not automatically legal effective/expiry dates; publishedAt only where explicitly supplied",
     "contactSemantics": "Numbers verified as published on an official page; no phone calls or operational tests",
     "coverageNote": "Bounded check of home and current announcements; no claim to exhaust historical notices or establish absence of a restriction",
     "directoryBytes": 49080,
-    "datedNoticeCount": 57,
+    "datedNoticeCount": 55,
     "downloads": {
       "contacts": "contacts.csv",
       "notices": "notices.csv"
     },
     "selectedDistrictCount": 36,
-    "selectedDistrictFailureCount": 3,
-    "refreshStatus": "partial"
+    "selectedDistrictFailureCount": 0,
+    "refreshStatus": "complete"
   },
   "districts": [
     {
       "districtCode": "466",
       "districtName": "Ahilyanagar",
       "website": "https://ahilyanagar.maharashtra.gov.in/en/",
-      "checkedAt": "2026-12-15T13:07:19.532698Z",
-      "lastAttemptAt": "2026-12-15T13:07:19.532698Z",
-      "status": "stale-partial",
+      "checkedAt": "2026-12-16T06:50:04.231650Z",
+      "lastAttemptAt": "2026-12-16T06:50:04.231650Z",
+      "status": "checked",
       "helplines": [
         {
           "label": "Citizen's Call center",
           "number": "155300",
           "numberPublished": "155300",
           "sourceUrl": "https://ahilyanagar.maharashtra.gov.in/en/",
-          "checkedAt": "2026-12-15T11:02:26.425624Z",
+          "checkedAt": "2026-12-16T06:50:04.231650Z",
           "verification": "published-on-official-site",
           "operationallyTested": false
         },
@@ -49,7 +49,7 @@
           "number": "1077",
           "numberPublished": "1077",
           "sourceUrl": "https://ahilyanagar.maharashtra.gov.in/en/",
-          "checkedAt": "2026-12-15T11:02:26.425624Z",
+          "checkedAt": "2026-12-16T06:50:04.231650Z",
           "verification": "published-on-official-site",
           "operationallyTested": false
         },
@@ -58,7 +58,7 @@
           "number": "0241-2323844",
           "numberPublished": "0241-2323844",
           "sourceUrl": "https://ahilyanagar.maharashtra.gov.in/en/department/helpline/",
-          "checkedAt": "2026-12-15T11:02:26.425624Z",
+          "checkedAt": "2026-12-16T06:50:04.231650Z",
           "verification": "published-on-official-site",
           "operationallyTested": false
         }
@@ -83,61 +83,47 @@
           "language": "en",
           "kind": "official-notice",
           "legalStatus": "not-assessed",
-          "checkedAt": "2026-12-15T11:02:26.425624Z",
+          "checkedAt": "2026-12-16T06:50:04.231650Z",
           "dateStatus": "dated",
           "listingPeriodStatus": "open-or-unspecified"
         }
       ],
-      "failures": [
-        {
-          "section": "home",
-          "url": "https://ahilyanagar.maharashtra.gov.in/en/",
-          "error": "<urlopen error [Errno -2] Name or service not known>"
-        }
-      ],
+      "failures": [],
       "sources": [
         {
           "url": "https://ahilyanagar.maharashtra.gov.in/en/",
-          "sha256": "a77961f1a5239f912cb913a4b4a93cbd3c1eda8b4bcb29124dc582f3d49c03e9",
-          "bytes": 195617,
-          "role": "district-home",
-          "retainedLastGood": true
+          "sha256": "194d873bf5c9d83a4b9956f7d2b938f3138d4ba51a2432ffd301785fe3c2a8ea",
+          "bytes": 196809,
+          "role": "district-home"
         },
         {
           "url": "https://ahilyanagar.maharashtra.gov.in/en/department/helpline/",
-          "sha256": "a761419510d4bebf7754a33f933738c93d92058d45e1643d7095f6f19ebb54c4",
+          "sha256": "5ab68caf42c60ae1841ca0b4f51f6881e56fdf3f6176e059de7c29ca0c13ceb8",
           "bytes": 135972,
-          "role": "helplines",
-          "retainedLastGood": true
+          "role": "helplines"
         },
         {
           "url": "https://ahilyanagar.maharashtra.gov.in/en/notice_category/announcements/",
-          "sha256": "c835530170fb1eccacc7245a98abcd50c9090fbc404b4a1a84a2508f9033120a",
-          "bytes": 171625,
-          "role": "notices-archive",
-          "retainedLastGood": true
+          "sha256": "d041116b7272c3bc8e57e7ad9c726fa519f31c0768427d16bea15362b3545368",
+          "bytes": 171821,
+          "role": "notices-archive"
         },
         {
           "url": "https://ahilyanagar.maharashtra.gov.in/en/notice/tanker-daily-report-2/",
-          "sha256": "dc64dd6353ab9fde3241ddc41492af9a1b6f6b37c1ffc8a53b35fe82a1439d94",
+          "sha256": "60a221ea48486dcc169baf7c288ad79b07caa672c169c1c981978876d03edc53",
           "bytes": 134581,
-          "role": "notice-detail",
-          "retainedLastGood": true
+          "role": "notice-detail"
         }
       ],
-      "helplinesCheckedAt": "2026-12-15T11:02:26.425624Z",
-      "noticesCheckedAt": "2026-12-15T11:02:26.425624Z",
-      "retainedLastGood": [
-        "helplines",
-        "notices"
-      ]
+      "helplinesCheckedAt": "2026-12-16T06:50:04.231650Z",
+      "noticesCheckedAt": "2026-12-16T06:50:04.231650Z"
     },
     {
       "districtCode": "467",
       "districtName": "Akola",
       "website": "https://akola.gov.in/",
-      "checkedAt": "2026-12-15T13:07:19.532698Z",
-      "lastAttemptAt": "2026-12-15T13:07:19.532698Z",
+      "checkedAt": "2026-12-16T06:50:04.231650Z",
+      "lastAttemptAt": "2026-12-16T06:50:04.231650Z",
       "status": "checked",
       "helplines": [
         {
@@ -145,7 +131,7 @@
           "number": "0724-2424444",
           "numberPublished": "0724-2424444",
           "sourceUrl": "https://akola.gov.in/",
-          "checkedAt": "2026-12-15T13:07:19.532698Z",
+          "checkedAt": "2026-12-16T06:50:04.231650Z",
           "verification": "published-on-official-site",
           "operationallyTested": false
         },
@@ -154,7 +140,7 @@
           "number": "0724-2424442",
           "numberPublished": "0724-2424442",
           "sourceUrl": "https://akola.gov.in/en/helpline/",
-          "checkedAt": "2026-12-15T13:07:19.532698Z",
+          "checkedAt": "2026-12-16T06:50:04.231650Z",
           "verification": "published-on-official-site",
           "operationallyTested": false
         },
@@ -163,7 +149,7 @@
           "number": "0724-2432153",
           "numberPublished": "0724-2432153",
           "sourceUrl": "https://akola.gov.in/en/helpline/",
-          "checkedAt": "2026-12-15T13:07:19.532698Z",
+          "checkedAt": "2026-12-16T06:50:04.231650Z",
           "verification": "published-on-official-site",
           "operationallyTested": false
         },
@@ -172,7 +158,7 @@
           "number": "0724-2435193",
           "numberPublished": "0724-2435193",
           "sourceUrl": "https://akola.gov.in/en/helpline/",
-          "checkedAt": "2026-12-15T13:07:19.532698Z",
+          "checkedAt": "2026-12-16T06:50:04.231650Z",
           "verification": "published-on-official-site",
           "operationallyTested": false
         }
@@ -197,7 +183,7 @@
           "language": "en",
           "kind": "official-notice",
           "legalStatus": "not-assessed",
-          "checkedAt": "2026-12-15T13:07:19.532698Z",
+          "checkedAt": "2026-12-16T06:50:04.231650Z",
           "dateStatus": "dated",
           "listingPeriodStatus": "open-or-unspecified",
           "alternateTitles": [
@@ -223,7 +209,7 @@
           "language": "en",
           "kind": "official-notice",
           "legalStatus": "not-assessed",
-          "checkedAt": "2026-12-15T13:07:19.532698Z",
+          "checkedAt": "2026-12-16T06:50:04.231650Z",
           "dateStatus": "dated",
           "listingPeriodStatus": "open-or-unspecified"
         }
@@ -255,15 +241,15 @@
           "role": "notice-detail"
         }
       ],
-      "helplinesCheckedAt": "2026-12-15T13:07:19.532698Z",
-      "noticesCheckedAt": "2026-12-15T13:07:19.532698Z"
+      "helplinesCheckedAt": "2026-12-16T06:50:04.231650Z",
+      "noticesCheckedAt": "2026-12-16T06:50:04.231650Z"
     },
     {
       "districtCode": "468",
       "districtName": "Amravati",
       "website": "https://amravati.gov.in/",
-      "checkedAt": "2026-12-15T13:07:19.532698Z",
-      "lastAttemptAt": "2026-12-15T13:07:19.532698Z",
+      "checkedAt": "2026-12-16T06:50:04.231650Z",
+      "lastAttemptAt": "2026-12-16T06:50:04.231650Z",
       "status": "checked",
       "helplines": [
         {
@@ -271,7 +257,7 @@
           "number": "07212662025",
           "numberPublished": "07212662025",
           "sourceUrl": "https://amravati.gov.in/",
-          "checkedAt": "2026-12-15T13:07:19.532698Z",
+          "checkedAt": "2026-12-16T06:50:04.231650Z",
           "verification": "published-on-official-site",
           "operationallyTested": false
         },
@@ -280,7 +266,7 @@
           "number": "1077",
           "numberPublished": "1077",
           "sourceUrl": "https://amravati.gov.in/en/home3/directory/helpline/",
-          "checkedAt": "2026-12-15T13:07:19.532698Z",
+          "checkedAt": "2026-12-16T06:50:04.231650Z",
           "verification": "published-on-official-site",
           "operationallyTested": false
         },
@@ -289,7 +275,7 @@
           "number": "1033",
           "numberPublished": "1033",
           "sourceUrl": "https://amravati.gov.in/en/home3/directory/helpline/",
-          "checkedAt": "2026-12-15T13:07:19.532698Z",
+          "checkedAt": "2026-12-16T06:50:04.231650Z",
           "verification": "published-on-official-site",
           "operationallyTested": false
         }
@@ -314,7 +300,7 @@
           "language": "mr",
           "kind": "official-notice",
           "legalStatus": "not-assessed",
-          "checkedAt": "2026-12-15T13:07:19.532698Z",
+          "checkedAt": "2026-12-16T06:50:04.231650Z",
           "dateStatus": "dated",
           "listingPeriodStatus": "open-or-unspecified"
         },
@@ -337,7 +323,7 @@
           "language": "mr",
           "kind": "official-notice",
           "legalStatus": "not-assessed",
-          "checkedAt": "2026-12-15T13:07:19.532698Z",
+          "checkedAt": "2026-12-16T06:50:04.231650Z",
           "dateStatus": "dated",
           "listingPeriodStatus": "open-or-unspecified"
         },
@@ -360,7 +346,7 @@
           "language": "mr",
           "kind": "official-notice",
           "legalStatus": "not-assessed",
-          "checkedAt": "2026-12-15T13:07:19.532698Z",
+          "checkedAt": "2026-12-16T06:50:04.231650Z",
           "dateStatus": "dated",
           "listingPeriodStatus": "open-or-unspecified"
         },
@@ -383,7 +369,7 @@
           "language": "mr",
           "kind": "official-notice",
           "legalStatus": "not-assessed",
-          "checkedAt": "2026-12-15T13:07:19.532698Z",
+          "checkedAt": "2026-12-16T06:50:04.231650Z",
           "dateStatus": "dated",
           "listingPeriodStatus": "open-or-unspecified"
         },
@@ -406,7 +392,7 @@
           "language": "mr",
           "kind": "official-notice",
           "legalStatus": "not-assessed",
-          "checkedAt": "2026-12-15T13:07:19.532698Z",
+          "checkedAt": "2026-12-16T06:50:04.231650Z",
           "dateStatus": "dated",
           "listingPeriodStatus": "open-or-unspecified"
         }
@@ -462,15 +448,15 @@
           "role": "notice-detail"
         }
       ],
-      "helplinesCheckedAt": "2026-12-15T13:07:19.532698Z",
-      "noticesCheckedAt": "2026-12-15T13:07:19.532698Z"
+      "helplinesCheckedAt": "2026-12-16T06:50:04.231650Z",
+      "noticesCheckedAt": "2026-12-16T06:50:04.231650Z"
     },
     {
       "districtCode": "469",
       "districtName": "Chhatrapati Sambhajinagar",
       "website": "https://chhatrapatisambhajinagar.maharashtra.gov.in/en/",
-      "checkedAt": "2026-12-15T13:07:19.532698Z",
-      "lastAttemptAt": "2026-12-15T13:07:19.532698Z",
+      "checkedAt": "2026-12-16T06:50:04.231650Z",
+      "lastAttemptAt": "2026-12-16T06:50:04.231650Z",
       "status": "checked",
       "helplines": [
         {
@@ -478,7 +464,7 @@
           "number": "155300",
           "numberPublished": "155300",
           "sourceUrl": "https://chhatrapatisambhajinagar.maharashtra.gov.in/en/",
-          "checkedAt": "2026-12-15T13:07:19.532698Z",
+          "checkedAt": "2026-12-16T06:50:04.231650Z",
           "verification": "published-on-official-site",
           "operationallyTested": false
         }
@@ -503,7 +489,7 @@
           "language": "en",
           "kind": "official-notice",
           "legalStatus": "not-assessed",
-          "checkedAt": "2026-12-15T13:07:19.532698Z",
+          "checkedAt": "2026-12-16T06:50:04.231650Z",
           "dateStatus": "dated",
           "listingPeriodStatus": "open-or-unspecified"
         },
@@ -526,7 +512,7 @@
           "language": "en",
           "kind": "official-notice",
           "legalStatus": "not-assessed",
-          "checkedAt": "2026-12-15T13:07:19.532698Z",
+          "checkedAt": "2026-12-16T06:50:04.231650Z",
           "dateStatus": "dated",
           "listingPeriodStatus": "open-or-unspecified"
         }
@@ -558,15 +544,15 @@
           "role": "notice-detail"
         }
       ],
-      "helplinesCheckedAt": "2026-12-15T13:07:19.532698Z",
-      "noticesCheckedAt": "2026-12-15T13:07:19.532698Z"
+      "helplinesCheckedAt": "2026-12-16T06:50:04.231650Z",
+      "noticesCheckedAt": "2026-12-16T06:50:04.231650Z"
     },
     {
       "districtCode": "470",
       "districtName": "Beed",
       "website": "https://beed.gov.in/en/",
-      "checkedAt": "2026-12-15T13:07:19.532698Z",
-      "lastAttemptAt": "2026-12-15T13:07:19.532698Z",
+      "checkedAt": "2026-12-16T06:50:04.231650Z",
+      "lastAttemptAt": "2026-12-16T06:50:04.231650Z",
       "status": "checked",
       "helplines": [
         {
@@ -574,7 +560,7 @@
           "number": "155300",
           "numberPublished": "155300",
           "sourceUrl": "https://beed.gov.in/en/",
-          "checkedAt": "2026-12-15T13:07:19.532698Z",
+          "checkedAt": "2026-12-16T06:50:04.231650Z",
           "verification": "published-on-official-site",
           "operationallyTested": false
         },
@@ -583,7 +569,7 @@
           "number": "1077",
           "numberPublished": "1077",
           "sourceUrl": "https://beed.gov.in/en/",
-          "checkedAt": "2026-12-15T13:07:19.532698Z",
+          "checkedAt": "2026-12-16T06:50:04.231650Z",
           "verification": "published-on-official-site",
           "operationallyTested": false
         },
@@ -592,7 +578,7 @@
           "number": "02442-299299",
           "numberPublished": "02442-299299",
           "sourceUrl": "https://beed.gov.in/en/",
-          "checkedAt": "2026-12-15T13:07:19.532698Z",
+          "checkedAt": "2026-12-16T06:50:04.231650Z",
           "verification": "published-on-official-site",
           "operationallyTested": false
         },
@@ -601,7 +587,7 @@
           "number": "02222027990",
           "numberPublished": "02222027990",
           "sourceUrl": "https://beed.gov.in/en/helpline/",
-          "checkedAt": "2026-12-15T13:07:19.532698Z",
+          "checkedAt": "2026-12-16T06:50:04.231650Z",
           "verification": "published-on-official-site",
           "operationallyTested": false
         }
@@ -611,33 +597,33 @@
       "sources": [
         {
           "url": "https://beed.gov.in/en/",
-          "sha256": "582b90c8abe7f49d5914312fbb4ec9778ee1dbb0596264a6db41bb9f7a1e298d",
-          "bytes": 225249,
+          "sha256": "99a247e87e5b2fa0601164d3dd23e31db5d70ae98a226addb063573db4d43cd1",
+          "bytes": 224922,
           "role": "district-home"
         },
         {
           "url": "https://beed.gov.in/en/helpline/",
-          "sha256": "cf51c9da614dcdbace5d4e189f52191ef0b1f3e123de0292b0f4938c71eb3d5b",
+          "sha256": "06baa5b6551b063da91fe739b59a3f4f58812a313e162c3872356adde5d89c91",
           "bytes": 138098,
           "role": "helplines"
         },
         {
           "url": "https://beed.gov.in/en/notice_category/announcements/",
-          "sha256": "e9febd1306a91b5e24ad0100c79f2b6f2fe128359a66e7f30bd164dab025493c",
-          "bytes": 149416,
+          "sha256": "48aacb333455da2e1a86084874d6966e7ec0ca747d4b1e24ebbede634a70e6b6",
+          "bytes": 147036,
           "role": "notices-archive"
         }
       ],
-      "helplinesCheckedAt": "2026-12-15T13:07:19.532698Z",
-      "noticesCheckedAt": "2026-12-15T13:07:19.532698Z",
+      "helplinesCheckedAt": "2026-12-16T06:50:04.231650Z",
+      "noticesCheckedAt": "2026-12-16T06:50:04.231650Z",
       "noticesStatus": "no-matching-items-in-checked-pages"
     },
     {
       "districtCode": "471",
       "districtName": "Bhandara",
       "website": "https://bhandara.gov.in/",
-      "checkedAt": "2026-12-15T13:07:19.532698Z",
-      "lastAttemptAt": "2026-12-15T13:07:19.532698Z",
+      "checkedAt": "2026-12-16T06:50:04.231650Z",
+      "lastAttemptAt": "2026-12-16T06:50:04.231650Z",
       "status": "checked",
       "helplines": [
         {
@@ -645,7 +631,7 @@
           "number": "155300",
           "numberPublished": "155300",
           "sourceUrl": "https://bhandara.gov.in/",
-          "checkedAt": "2026-12-15T13:07:19.532698Z",
+          "checkedAt": "2026-12-16T06:50:04.231650Z",
           "verification": "published-on-official-site",
           "operationallyTested": false
         }
@@ -670,7 +656,7 @@
           "language": "en",
           "kind": "official-notice",
           "legalStatus": "not-assessed",
-          "checkedAt": "2026-12-15T13:07:19.532698Z",
+          "checkedAt": "2026-12-16T06:50:04.231650Z",
           "dateStatus": "dated",
           "listingPeriodStatus": "ended"
         }
@@ -679,38 +665,38 @@
       "sources": [
         {
           "url": "https://bhandara.gov.in/",
-          "sha256": "3cefabd3d9c19af463a76272de0037155dbc78cec256cdc3ab5e34f35db6d518",
-          "bytes": 197462,
+          "sha256": "e2b49854f158e0a2c13345d9661fc165db0ba3a30b2ba98bf99f4fd4a77ae684",
+          "bytes": 198368,
           "role": "district-home"
         },
         {
           "url": "https://bhandara.gov.in/helpline/",
-          "sha256": "1d15e00ddc9962b3bdf00bbedd7b0777a888074e125c6bb858a9b9a827acf41e",
+          "sha256": "90d351342cab7dba86815945fae18de0eefd8d2510657887389927b5cdfa3553",
           "bytes": 118319,
           "role": "helplines"
         },
         {
           "url": "https://bhandara.gov.in/notice_category/announcements/",
-          "sha256": "2bad35401dc14a8c0c770bb12797685736ceca68c2bc35b8f76d6c090c95e579",
+          "sha256": "8479720b772831e7d2ebe65d82d3c5e8a3841a815cda310e1ea1a7eecee571b1",
           "bytes": 148459,
           "role": "notices-archive"
         },
         {
           "url": "https://bhandara.gov.in/notice/regarding-the-initiation-of-a-tender-process-for-the-supply-of-meals-snacks-tea-and-water-for-the-district-collectors-office-bhandara/",
-          "sha256": "abf157c322aea585a090360272c7701e6ca6684a24cf94667c038772a4321b44",
+          "sha256": "14fe4fc0df0a4cbb0aa1fb36c4953e1dd156ec80c8dac5610d08d4c89ea24b07",
           "bytes": 122266,
           "role": "notice-detail"
         }
       ],
-      "helplinesCheckedAt": "2026-12-15T13:07:19.532698Z",
-      "noticesCheckedAt": "2026-12-15T13:07:19.532698Z"
+      "helplinesCheckedAt": "2026-12-16T06:50:04.231650Z",
+      "noticesCheckedAt": "2026-12-16T06:50:04.231650Z"
     },
     {
       "districtCode": "472",
       "districtName": "Buldhana",
       "website": "https://buldhana.nic.in/en/",
-      "checkedAt": "2026-12-15T13:07:19.532698Z",
-      "lastAttemptAt": "2026-12-15T13:07:19.532698Z",
+      "checkedAt": "2026-12-16T06:50:04.231650Z",
+      "lastAttemptAt": "2026-12-16T06:50:04.231650Z",
       "status": "checked",
       "helplines": [
         {
@@ -718,7 +704,7 @@
           "number": "155300",
           "numberPublished": "155300",
           "sourceUrl": "https://buldhana.nic.in/en/",
-          "checkedAt": "2026-12-15T13:07:19.532698Z",
+          "checkedAt": "2026-12-16T06:50:04.231650Z",
           "verification": "published-on-official-site",
           "operationallyTested": false
         }
@@ -743,7 +729,7 @@
           "language": "en",
           "kind": "official-notice",
           "legalStatus": "not-assessed",
-          "checkedAt": "2026-12-15T13:07:19.532698Z",
+          "checkedAt": "2026-12-16T06:50:04.231650Z",
           "dateStatus": "dated",
           "listingPeriodStatus": "open-or-unspecified"
         },
@@ -766,7 +752,7 @@
           "language": "en",
           "kind": "official-notice",
           "legalStatus": "not-assessed",
-          "checkedAt": "2026-12-15T13:07:19.532698Z",
+          "checkedAt": "2026-12-16T06:50:04.231650Z",
           "dateStatus": "dated",
           "listingPeriodStatus": "open-or-unspecified"
         },
@@ -789,7 +775,7 @@
           "language": "en",
           "kind": "official-notice",
           "legalStatus": "not-assessed",
-          "checkedAt": "2026-12-15T13:07:19.532698Z",
+          "checkedAt": "2026-12-16T06:50:04.231650Z",
           "dateStatus": "dated",
           "listingPeriodStatus": "open-or-unspecified"
         },
@@ -812,7 +798,7 @@
           "language": "en",
           "kind": "official-notice",
           "legalStatus": "not-assessed",
-          "checkedAt": "2026-12-15T13:07:19.532698Z",
+          "checkedAt": "2026-12-16T06:50:04.231650Z",
           "dateStatus": "dated",
           "listingPeriodStatus": "open-or-unspecified"
         }
@@ -862,15 +848,15 @@
           "role": "notice-detail"
         }
       ],
-      "helplinesCheckedAt": "2026-12-15T13:07:19.532698Z",
-      "noticesCheckedAt": "2026-12-15T13:07:19.532698Z"
+      "helplinesCheckedAt": "2026-12-16T06:50:04.231650Z",
+      "noticesCheckedAt": "2026-12-16T06:50:04.231650Z"
     },
     {
       "districtCode": "473",
       "districtName": "Chandrapur",
       "website": "https://chanda.nic.in/",
-      "checkedAt": "2026-12-15T13:07:19.532698Z",
-      "lastAttemptAt": "2026-12-15T13:07:19.532698Z",
+      "checkedAt": "2026-12-16T06:50:04.231650Z",
+      "lastAttemptAt": "2026-12-16T06:50:04.231650Z",
       "status": "checked",
       "helplines": [
         {
@@ -878,7 +864,7 @@
           "number": "112",
           "numberPublished": "११२",
           "sourceUrl": "https://chanda.nic.in/",
-          "checkedAt": "2026-12-15T13:07:19.532698Z",
+          "checkedAt": "2026-12-16T06:50:04.231650Z",
           "verification": "published-on-official-site",
           "operationallyTested": false
         },
@@ -887,7 +873,7 @@
           "number": "1077",
           "numberPublished": "1077",
           "sourceUrl": "https://chanda.nic.in/en/helpline/",
-          "checkedAt": "2026-12-15T13:07:19.532698Z",
+          "checkedAt": "2026-12-16T06:50:04.231650Z",
           "verification": "published-on-official-site",
           "operationallyTested": false
         },
@@ -896,7 +882,7 @@
           "number": "07172-251597",
           "numberPublished": "07172-251597",
           "sourceUrl": "https://chanda.nic.in/en/helpline/",
-          "checkedAt": "2026-12-15T13:07:19.532698Z",
+          "checkedAt": "2026-12-16T06:50:04.231650Z",
           "verification": "published-on-official-site",
           "operationallyTested": false
         }
@@ -906,8 +892,8 @@
       "sources": [
         {
           "url": "https://chanda.nic.in/",
-          "sha256": "ca4fb9b2817657fb96dacbfc75b67fc0bf16e4a57a1fd25c3ed4067209836bfe",
-          "bytes": 212746,
+          "sha256": "d59930c9adbccee28e391da41d13b2b6ab23ce5e6bd4841abf5b5da71c923b16",
+          "bytes": 212569,
           "role": "district-home"
         },
         {
@@ -918,21 +904,21 @@
         },
         {
           "url": "https://chanda.nic.in/en/notice_category/announcements/",
-          "sha256": "baf78975d9f32ac4005af7ac3f7035978915e586fd9d02b06c09e9e9fcdd2a76",
-          "bytes": 147952,
+          "sha256": "98fef21cab252c68b783b6c1810062d184c13dd2fd188b9ad2459b8f8f6a7e19",
+          "bytes": 150379,
           "role": "notices-archive"
         }
       ],
-      "helplinesCheckedAt": "2026-12-15T13:07:19.532698Z",
-      "noticesCheckedAt": "2026-12-15T13:07:19.532698Z",
+      "helplinesCheckedAt": "2026-12-16T06:50:04.231650Z",
+      "noticesCheckedAt": "2026-12-16T06:50:04.231650Z",
       "noticesStatus": "no-matching-items-in-checked-pages"
     },
     {
       "districtCode": "474",
       "districtName": "Dhule",
       "website": "https://dhule.gov.in/",
-      "checkedAt": "2026-12-15T13:07:19.532698Z",
-      "lastAttemptAt": "2026-12-15T13:07:19.532698Z",
+      "checkedAt": "2026-12-16T06:50:04.231650Z",
+      "lastAttemptAt": "2026-12-16T06:50:04.231650Z",
       "status": "checked",
       "helplines": [
         {
@@ -940,7 +926,7 @@
           "number": "155300",
           "numberPublished": "१५५३००",
           "sourceUrl": "https://dhule.gov.in/",
-          "checkedAt": "2026-12-15T13:07:19.532698Z",
+          "checkedAt": "2026-12-16T06:50:04.231650Z",
           "verification": "published-on-official-site",
           "operationallyTested": false
         },
@@ -949,7 +935,7 @@
           "number": "1551",
           "numberPublished": "१५५१",
           "sourceUrl": "https://dhule.gov.in/",
-          "checkedAt": "2026-12-15T13:07:19.532698Z",
+          "checkedAt": "2026-12-16T06:50:04.231650Z",
           "verification": "published-on-official-site",
           "operationallyTested": false
         },
@@ -958,7 +944,7 @@
           "number": "1077",
           "numberPublished": "१०७७",
           "sourceUrl": "https://dhule.gov.in/",
-          "checkedAt": "2026-12-15T13:07:19.532698Z",
+          "checkedAt": "2026-12-16T06:50:04.231650Z",
           "verification": "published-on-official-site",
           "operationallyTested": false
         }
@@ -968,7 +954,7 @@
       "sources": [
         {
           "url": "https://dhule.gov.in/",
-          "sha256": "dccc2b715b65aecc30a5a9f7dfce16e716eb7620ec6c8f3aed283388c778624a",
+          "sha256": "fe88b7f770f8a59db991dd209a0b60b59fe73db86131409c4cf2a535cd0aa537",
           "bytes": 234954,
           "role": "district-home"
         },
@@ -985,16 +971,16 @@
           "role": "notices-archive"
         }
       ],
-      "helplinesCheckedAt": "2026-12-15T13:07:19.532698Z",
-      "noticesCheckedAt": "2026-12-15T13:07:19.532698Z",
+      "helplinesCheckedAt": "2026-12-16T06:50:04.231650Z",
+      "noticesCheckedAt": "2026-12-16T06:50:04.231650Z",
       "noticesStatus": "no-matching-items-in-checked-pages"
     },
     {
       "districtCode": "475",
       "districtName": "Gadchiroli",
       "website": "https://gadchiroli.gov.in/",
-      "checkedAt": "2026-12-15T13:07:19.532698Z",
-      "lastAttemptAt": "2026-12-15T13:07:19.532698Z",
+      "checkedAt": "2026-12-16T06:50:04.231650Z",
+      "lastAttemptAt": "2026-12-16T06:50:04.231650Z",
       "status": "checked",
       "helplines": [
         {
@@ -1002,7 +988,7 @@
           "number": "155300",
           "numberPublished": "155300",
           "sourceUrl": "https://gadchiroli.gov.in/",
-          "checkedAt": "2026-12-15T13:07:19.532698Z",
+          "checkedAt": "2026-12-16T06:50:04.231650Z",
           "verification": "published-on-official-site",
           "operationallyTested": false
         },
@@ -1011,7 +997,7 @@
           "number": "07132 222031",
           "numberPublished": "07132 222031",
           "sourceUrl": "https://gadchiroli.gov.in/",
-          "checkedAt": "2026-12-15T13:07:19.532698Z",
+          "checkedAt": "2026-12-16T06:50:04.231650Z",
           "verification": "published-on-official-site",
           "operationallyTested": false
         }
@@ -1036,7 +1022,7 @@
           "language": "en",
           "kind": "official-notice",
           "legalStatus": "not-assessed",
-          "checkedAt": "2026-12-15T13:07:19.532698Z",
+          "checkedAt": "2026-12-16T06:50:04.231650Z",
           "dateStatus": "dated",
           "listingPeriodStatus": "open-or-unspecified"
         },
@@ -1059,7 +1045,7 @@
           "language": "en",
           "kind": "official-notice",
           "legalStatus": "not-assessed",
-          "checkedAt": "2026-12-15T13:07:19.532698Z",
+          "checkedAt": "2026-12-16T06:50:04.231650Z",
           "dateStatus": "dated",
           "listingPeriodStatus": "open-or-unspecified"
         }
@@ -1068,44 +1054,44 @@
       "sources": [
         {
           "url": "https://gadchiroli.gov.in/",
-          "sha256": "ac9d488c1f2d751332eb1917c995f8bcf05691872e3a8252e0f956831a356c9e",
-          "bytes": 185521,
+          "sha256": "a08be70366eaaefda458203cb4da972b9aa1c307f618831a2236256b0f567131",
+          "bytes": 185569,
           "role": "district-home"
         },
         {
           "url": "https://gadchiroli.gov.in/helpline/",
-          "sha256": "074ddeb6614d77074bdd20397ac01b7b4b68d4f03704b3a49ee04c7f7bb921be",
+          "sha256": "344132ae2e20e15b36caac8fbfdafc7dd000a266223611ed69bb636c62e94d7c",
           "bytes": 122529,
           "role": "helplines"
         },
         {
           "url": "https://gadchiroli.gov.in/notice_category/announcements/",
-          "sha256": "2d9753d25bfb85e65a25e64c066a6a3598e476456eae5f5459bca4720fb090d2",
-          "bytes": 149665,
+          "sha256": "113d47d1aca07e5f71b3565d85073059afe563a6a2ac4cd8937c71dfe446da7d",
+          "bytes": 149530,
           "role": "notices-archive"
         },
         {
           "url": "https://gadchiroli.gov.in/notice/section-191-notification-for-acquisition-of-private-land-at-mouza-darshani-mal-tal-dist-gadchiroli-for-construction-of-service-road-for-rising-main-of-talodhi-mo-lift-irrigation-scheme-dated/",
-          "sha256": "62c8a996d7510437b3ba2c6d35f7160734285ee46014b08725f26cd17dd8f245",
+          "sha256": "8dcdbc3bd23291dd9eb081809bb97c21587ac9b9cf04576a9cf38735ce5f9a60",
           "bytes": 127176,
           "role": "notice-detail"
         },
         {
           "url": "https://gadchiroli.gov.in/notice/section-191-notification-for-acquisition-of-private-land-at-mouza-darshani-chak-tal-dist-gadchiroli-for-construction-of-service-road-for-rising-main-of-talodhi-mo-lift-irrigation-scheme-dated/",
-          "sha256": "0621170c0bf09f299f3af9573c11f66f95dd9786d71528ee33e1abaae6c767f6",
+          "sha256": "dce62077a00d149e19933be241a104c2ff15d9dfbd7d735c2c6ce4631eb86a97",
           "bytes": 127190,
           "role": "notice-detail"
         }
       ],
-      "helplinesCheckedAt": "2026-12-15T13:07:19.532698Z",
-      "noticesCheckedAt": "2026-12-15T13:07:19.532698Z"
+      "helplinesCheckedAt": "2026-12-16T06:50:04.231650Z",
+      "noticesCheckedAt": "2026-12-16T06:50:04.231650Z"
     },
     {
       "districtCode": "476",
       "districtName": "Gondia",
       "website": "https://gondia.gov.in/",
-      "checkedAt": "2026-12-15T13:07:19.532698Z",
-      "lastAttemptAt": "2026-12-15T13:07:19.532698Z",
+      "checkedAt": "2026-12-16T06:50:04.231650Z",
+      "lastAttemptAt": "2026-12-16T06:50:04.231650Z",
       "status": "checked",
       "helplines": [
         {
@@ -1113,7 +1099,7 @@
           "number": "155300",
           "numberPublished": "१५५३००",
           "sourceUrl": "https://gondia.gov.in/",
-          "checkedAt": "2026-12-15T13:07:19.532698Z",
+          "checkedAt": "2026-12-16T06:50:04.231650Z",
           "verification": "published-on-official-site",
           "operationallyTested": false
         }
@@ -1137,7 +1123,7 @@
           "language": "mr",
           "kind": "official-notice",
           "legalStatus": "not-assessed",
-          "checkedAt": "2026-12-15T13:07:19.532698Z",
+          "checkedAt": "2026-12-16T06:50:04.231650Z",
           "dateStatus": "dated",
           "listingPeriodStatus": "open-or-unspecified"
         },
@@ -1159,7 +1145,7 @@
           "language": "mr",
           "kind": "official-notice",
           "legalStatus": "not-assessed",
-          "checkedAt": "2026-12-15T13:07:19.532698Z",
+          "checkedAt": "2026-12-16T06:50:04.231650Z",
           "dateStatus": "dated",
           "listingPeriodStatus": "open-or-unspecified"
         }
@@ -1197,23 +1183,23 @@
           "role": "notice-detail"
         }
       ],
-      "helplinesCheckedAt": "2026-12-15T13:07:19.532698Z",
-      "noticesCheckedAt": "2026-12-15T13:07:19.532698Z"
+      "helplinesCheckedAt": "2026-12-16T06:50:04.231650Z",
+      "noticesCheckedAt": "2026-12-16T06:50:04.231650Z"
     },
     {
       "districtCode": "477",
       "districtName": "Hingoli",
       "website": "https://hingoli.nic.in/",
-      "checkedAt": "2026-12-15T13:07:19.532698Z",
-      "lastAttemptAt": "2026-12-15T13:07:19.532698Z",
-      "status": "partial",
+      "checkedAt": "2026-12-16T06:50:04.231650Z",
+      "lastAttemptAt": "2026-12-16T06:50:04.231650Z",
+      "status": "checked",
       "helplines": [
         {
           "label": "Collector office",
           "number": "02456-221701",
           "numberPublished": "02456-221701",
           "sourceUrl": "https://hingoli.nic.in/en/telephone-directory/",
-          "checkedAt": "2026-12-15T13:07:19.532698Z",
+          "checkedAt": "2026-12-16T06:50:04.231650Z",
           "verification": "published-on-official-site",
           "operationallyTested": false
         },
@@ -1222,7 +1208,7 @@
           "number": "02456-220417",
           "numberPublished": "02456-220417",
           "sourceUrl": "https://hingoli.nic.in/en/telephone-directory/",
-          "checkedAt": "2026-12-15T13:07:19.532698Z",
+          "checkedAt": "2026-12-16T06:50:04.231650Z",
           "verification": "published-on-official-site",
           "operationallyTested": false
         }
@@ -1251,59 +1237,82 @@
           "language": "mr",
           "kind": "official-notice",
           "legalStatus": "not-assessed",
-          "checkedAt": "2026-12-15T13:07:19.532698Z",
+          "checkedAt": "2026-12-16T06:50:04.231650Z",
+          "dateStatus": "dated",
+          "listingPeriodStatus": "open-or-unspecified"
+        },
+        {
+          "title": "हिंगोली जिल्ह्यातील २०० पेक्षा कमी खाटा असलेल्या शासकीय रुग्णालयांमध्ये महिला स्वयं-सहाय्यता गटांमार्फत (SHG) आहार सेवा पुरविण्याबाबत फेरजाहिरात",
+          "description": "हिंगोली जिल्ह्यातील २०० पेक्षा कमी खाटा असलेल्या शासकीय रुग्णालयांमध्ये महिला स्वयं-सहाय्यता गटांमार्फत (SHG) आहार सेवा पुरविण्याबाबत फेरजाहिरात",
+          "url": "https://hingoli.nic.in/notice/%e0%a4%b9%e0%a4%bf%e0%a4%82%e0%a4%97%e0%a5%8b%e0%a4%b2%e0%a5%80-%e0%a4%9c%e0%a4%bf%e0%a4%b2%e0%a5%8d%e0%a4%b9%e0%a5%8d%e0%a4%af%e0%a4%be%e0%a4%a4%e0%a5%80%e0%a4%b2-%e0%a5%a8%e0%a5%a6%e0%a5%a6/",
+          "sourceUrl": "https://hingoli.nic.in/notice/%e0%a4%b9%e0%a4%bf%e0%a4%82%e0%a4%97%e0%a5%8b%e0%a4%b2%e0%a5%80-%e0%a4%9c%e0%a4%bf%e0%a4%b2%e0%a5%8d%e0%a4%b9%e0%a5%8d%e0%a4%af%e0%a4%be%e0%a4%a4%e0%a5%80%e0%a4%b2-%e0%a5%a8%e0%a5%a6%e0%a5%a6/",
+          "documentUrl": "https://cdn.s3waas.gov.in/s306409663226af2f3114485aa4e0a23b4/uploads/2026/11/17956940279439.pdf",
+          "documents": [
+            {
+              "title": "पहा (2 MB)",
+              "url": "https://cdn.s3waas.gov.in/s306409663226af2f3114485aa4e0a23b4/uploads/2026/11/17956940279439.pdf"
+            }
+          ],
+          "startDate": "2026-11-25",
+          "endDate": "2026-12-27",
+          "id": "477-56cb5ed84cf9b8",
+          "category": "public-support",
+          "language": "mr",
+          "kind": "official-notice",
+          "legalStatus": "not-assessed",
+          "checkedAt": "2026-12-16T06:50:04.231650Z",
           "dateStatus": "dated",
           "listingPeriodStatus": "open-or-unspecified"
         }
       ],
-      "failures": [
-        {
-          "section": "notice-detail",
-          "url": "https://hingoli.nic.in/notice/%e0%a4%b9%e0%a4%bf%e0%a4%82%e0%a4%97%e0%a5%8b%e0%a4%b2%e0%a5%80-%e0%a4%9c%e0%a4%bf%e0%a4%b2%e0%a5%8d%e0%a4%b9%e0%a5%8d%e0%a4%af%e0%a4%be%e0%a4%a4%e0%a5%80%e0%a4%b2-%e0%a5%a8%e0%a5%a6%e0%a5%a6/",
-          "error": "Remote end closed connection without response"
-        }
-      ],
+      "failures": [],
       "sources": [
         {
           "url": "https://hingoli.nic.in/",
-          "sha256": "ee997f23e550776f1ef962e67c8d8cc26e73f762bf2369e8bf6609490146e3be",
-          "bytes": 253300,
+          "sha256": "5aff1baba4a3b1a302b1224311b4c58981579bd41b8a18a67978e1cb38bf044d",
+          "bytes": 253316,
           "role": "district-home"
         },
         {
           "url": "https://hingoli.nic.in/en/helpline/",
-          "sha256": "5bdb41a3a52ad9307f85a8b94fd84ccef90d08930f878fa586d9ada5e35a0881",
+          "sha256": "18029696645227a900357151a37c3a540f2f61213ea09dc6059aa0132e64510d",
           "bytes": 122690,
           "role": "helplines"
         },
         {
           "url": "https://hingoli.nic.in/en/telephone-directory/",
-          "sha256": "1e570f8a28819f3e3a97576666927f92d2a69a85cad8699dd7cbc977e4cce7ee",
+          "sha256": "ff56c4ea820ad3a04691693727b472b1a7b6d7d155c4b488ff25b642bd5ec48e",
           "bytes": 123405,
           "role": "helplines"
         },
         {
           "url": "https://hingoli.nic.in/en/notice_category/announcements/",
-          "sha256": "d4f7fc9a8bf36738c37fb3861862358e570ef4ac0ae58bf54bc0c74a59273ca2",
-          "bytes": 152180,
+          "sha256": "439a6df70e65a8ad3d558a31af280f1ac4db4e38d38aa0a3d3add86686ccc168",
+          "bytes": 152252,
           "role": "notices-archive"
         },
         {
           "url": "https://hingoli.nic.in/notice/%e0%a4%a7%e0%a4%b0%e0%a5%8d%e0%a4%ae%e0%a4%be%e0%a4%a6%e0%a4%be%e0%a4%af-%e0%a4%86%e0%a4%af%e0%a5%81%e0%a4%95%e0%a5%8d%e0%a4%a4%e0%a4%be%e0%a4%82%e0%a4%95%e0%a4%a1%e0%a5%87-%e0%a4%a8%e0%a5%8b-2/",
-          "sha256": "e48e9fb3ad3487780841eb48acf9fb9dd3758391597747257a811507e0142619",
+          "sha256": "cb7c2c9679cde1f758f3e1bc5b648a3bc8a25ea26f6df3798f14c6615b48ff78",
           "bytes": 149080,
+          "role": "notice-detail"
+        },
+        {
+          "url": "https://hingoli.nic.in/notice/%e0%a4%b9%e0%a4%bf%e0%a4%82%e0%a4%97%e0%a5%8b%e0%a4%b2%e0%a5%80-%e0%a4%9c%e0%a4%bf%e0%a4%b2%e0%a5%8d%e0%a4%b9%e0%a5%8d%e0%a4%af%e0%a4%be%e0%a4%a4%e0%a5%80%e0%a4%b2-%e0%a5%a8%e0%a5%a6%e0%a5%a6/",
+          "sha256": "1391b07c9920797c001bea0fcaf50ab9228f4d0e7455f613259c9056ec32a181",
+          "bytes": 141560,
           "role": "notice-detail"
         }
       ],
-      "helplinesCheckedAt": "2026-12-15T13:07:19.532698Z",
-      "noticesCheckedAt": "2026-12-15T13:07:19.532698Z"
+      "helplinesCheckedAt": "2026-12-16T06:50:04.231650Z",
+      "noticesCheckedAt": "2026-12-16T06:50:04.231650Z"
     },
     {
       "districtCode": "478",
       "districtName": "Jalgaon",
       "website": "https://jalgaon.gov.in/",
-      "checkedAt": "2026-12-15T13:07:19.532698Z",
-      "lastAttemptAt": "2026-12-15T13:07:19.532698Z",
+      "checkedAt": "2026-12-16T06:50:04.231650Z",
+      "lastAttemptAt": "2026-12-16T06:50:04.231650Z",
       "status": "checked",
       "helplines": [
         {
@@ -1311,7 +1320,7 @@
           "number": "1077",
           "numberPublished": "1077",
           "sourceUrl": "https://jalgaon.gov.in/",
-          "checkedAt": "2026-12-15T13:07:19.532698Z",
+          "checkedAt": "2026-12-16T06:50:04.231650Z",
           "verification": "published-on-official-site",
           "operationallyTested": false
         },
@@ -1320,7 +1329,7 @@
           "number": "155300",
           "numberPublished": "155300",
           "sourceUrl": "https://jalgaon.gov.in/",
-          "checkedAt": "2026-12-15T13:07:19.532698Z",
+          "checkedAt": "2026-12-16T06:50:04.231650Z",
           "verification": "published-on-official-site",
           "operationallyTested": false
         }
@@ -1345,7 +1354,7 @@
           "language": "mr",
           "kind": "official-notice",
           "legalStatus": "not-assessed",
-          "checkedAt": "2026-12-15T13:07:19.532698Z",
+          "checkedAt": "2026-12-16T06:50:04.231650Z",
           "dateStatus": "dated",
           "listingPeriodStatus": "open-or-unspecified"
         }
@@ -1377,15 +1386,15 @@
           "role": "notice-detail"
         }
       ],
-      "helplinesCheckedAt": "2026-12-15T13:07:19.532698Z",
-      "noticesCheckedAt": "2026-12-15T13:07:19.532698Z"
+      "helplinesCheckedAt": "2026-12-16T06:50:04.231650Z",
+      "noticesCheckedAt": "2026-12-16T06:50:04.231650Z"
     },
     {
       "districtCode": "479",
       "districtName": "Jalna",
       "website": "https://jalna.gov.in/",
-      "checkedAt": "2026-12-15T13:07:19.532698Z",
-      "lastAttemptAt": "2026-12-15T13:07:19.532698Z",
+      "checkedAt": "2026-12-16T06:50:04.231650Z",
+      "lastAttemptAt": "2026-12-16T06:50:04.231650Z",
       "status": "checked",
       "helplines": [
         {
@@ -1393,7 +1402,7 @@
           "number": "1077",
           "numberPublished": "1077",
           "sourceUrl": "https://jalna.gov.in/en/helpline/",
-          "checkedAt": "2026-12-15T13:07:19.532698Z",
+          "checkedAt": "2026-12-16T06:50:04.231650Z",
           "verification": "published-on-official-site",
           "operationallyTested": false
         }
@@ -1403,33 +1412,33 @@
       "sources": [
         {
           "url": "https://jalna.gov.in/",
-          "sha256": "e847a64eede6723574fd1b83fbac97a15f8450c48bb5e5cb9833a9f498da7d85",
-          "bytes": 244560,
+          "sha256": "bc339a554971999ae359a0d92b5d75afa03713991fbe17424af69c7e0fb71fe9",
+          "bytes": 243974,
           "role": "district-home"
         },
         {
           "url": "https://jalna.gov.in/en/helpline/",
-          "sha256": "c8768b18a7adaff20ea3a0bd58c820cc1d482bb3eece6f7c57219b52bbe9074b",
+          "sha256": "63b850eaa348024c93701b167772ac14b369f2725925d3a4e0bdbbb52ff8e198",
           "bytes": 138424,
           "role": "helplines"
         },
         {
           "url": "https://jalna.gov.in/en/notice_category/announcements/",
-          "sha256": "54475d21be4097fa0a0a115795a26e9ff4b9be59840d7fbf8311e81accfb3a42",
-          "bytes": 159780,
+          "sha256": "67344bee1f20f97e0387e9a1b182128d3a686502b8cc7823ddd8c141fb512e78",
+          "bytes": 154351,
           "role": "notices-archive"
         }
       ],
-      "helplinesCheckedAt": "2026-12-15T13:07:19.532698Z",
-      "noticesCheckedAt": "2026-12-15T13:07:19.532698Z",
+      "helplinesCheckedAt": "2026-12-16T06:50:04.231650Z",
+      "noticesCheckedAt": "2026-12-16T06:50:04.231650Z",
       "noticesStatus": "no-matching-items-in-checked-pages"
     },
     {
       "districtCode": "480",
       "districtName": "Kolhapur",
       "website": "https://kolhapur.gov.in/en/",
-      "checkedAt": "2026-12-15T13:07:19.532698Z",
-      "lastAttemptAt": "2026-12-15T13:07:19.532698Z",
+      "checkedAt": "2026-12-16T06:50:04.231650Z",
+      "lastAttemptAt": "2026-12-16T06:50:04.231650Z",
       "status": "checked",
       "helplines": [
         {
@@ -1437,7 +1446,7 @@
           "number": "1077",
           "numberPublished": "1077",
           "sourceUrl": "https://kolhapur.gov.in/en/",
-          "checkedAt": "2026-12-15T13:07:19.532698Z",
+          "checkedAt": "2026-12-16T06:50:04.231650Z",
           "verification": "published-on-official-site",
           "operationallyTested": false
         },
@@ -1446,7 +1455,7 @@
           "number": "0231-2659232",
           "numberPublished": "0231-2659232",
           "sourceUrl": "https://kolhapur.gov.in/en/",
-          "checkedAt": "2026-12-15T13:07:19.532698Z",
+          "checkedAt": "2026-12-16T06:50:04.231650Z",
           "verification": "published-on-official-site",
           "operationallyTested": false
         },
@@ -1455,7 +1464,7 @@
           "number": "2652950",
           "numberPublished": "2652950",
           "sourceUrl": "https://kolhapur.gov.in/en/",
-          "checkedAt": "2026-12-15T13:07:19.532698Z",
+          "checkedAt": "2026-12-16T06:50:04.231650Z",
           "verification": "published-on-official-site",
           "operationallyTested": false
         },
@@ -1464,7 +1473,7 @@
           "number": "2652953",
           "numberPublished": "2652953",
           "sourceUrl": "https://kolhapur.gov.in/en/",
-          "checkedAt": "2026-12-15T13:07:19.532698Z",
+          "checkedAt": "2026-12-16T06:50:04.231650Z",
           "verification": "published-on-official-site",
           "operationallyTested": false
         },
@@ -1473,7 +1482,7 @@
           "number": "2652954",
           "numberPublished": "2652954",
           "sourceUrl": "https://kolhapur.gov.in/en/",
-          "checkedAt": "2026-12-15T13:07:19.532698Z",
+          "checkedAt": "2026-12-16T06:50:04.231650Z",
           "verification": "published-on-official-site",
           "operationallyTested": false
         },
@@ -1482,7 +1491,7 @@
           "number": "+91 8275121077",
           "numberPublished": "+91 8275121077",
           "sourceUrl": "https://kolhapur.gov.in/en/",
-          "checkedAt": "2026-12-15T13:07:19.532698Z",
+          "checkedAt": "2026-12-16T06:50:04.231650Z",
           "verification": "published-on-official-site",
           "operationallyTested": false
         },
@@ -1491,7 +1500,7 @@
           "number": "155300",
           "numberPublished": "155300",
           "sourceUrl": "https://kolhapur.gov.in/en/",
-          "checkedAt": "2026-12-15T13:07:19.532698Z",
+          "checkedAt": "2026-12-16T06:50:04.231650Z",
           "verification": "published-on-official-site",
           "operationallyTested": false
         },
@@ -1500,7 +1509,7 @@
           "number": "0231-2545473",
           "numberPublished": "0231-2545473",
           "sourceUrl": "https://kolhapur.gov.in/en/helpline/",
-          "checkedAt": "2026-12-15T13:07:19.532698Z",
+          "checkedAt": "2026-12-16T06:50:04.231650Z",
           "verification": "published-on-official-site",
           "operationallyTested": false
         },
@@ -1509,7 +1518,7 @@
           "number": "8669052600",
           "numberPublished": "8669052600",
           "sourceUrl": "https://kolhapur.gov.in/en/helpline/",
-          "checkedAt": "2026-12-15T13:07:19.532698Z",
+          "checkedAt": "2026-12-16T06:50:04.231650Z",
           "verification": "published-on-official-site",
           "operationallyTested": false
         },
@@ -1518,7 +1527,7 @@
           "number": "1800-22-4950",
           "numberPublished": "1800-22-4950",
           "sourceUrl": "https://kolhapur.gov.in/en/helpline/",
-          "checkedAt": "2026-12-15T13:07:19.532698Z",
+          "checkedAt": "2026-12-16T06:50:04.231650Z",
           "verification": "published-on-official-site",
           "operationallyTested": false
         },
@@ -1527,7 +1536,7 @@
           "number": "1967",
           "numberPublished": "1967",
           "sourceUrl": "https://kolhapur.gov.in/en/helpline/",
-          "checkedAt": "2026-12-15T13:07:19.532698Z",
+          "checkedAt": "2026-12-16T06:50:04.231650Z",
           "verification": "published-on-official-site",
           "operationallyTested": false
         }
@@ -1554,16 +1563,16 @@
           "role": "notices-archive"
         }
       ],
-      "helplinesCheckedAt": "2026-12-15T13:07:19.532698Z",
-      "noticesCheckedAt": "2026-12-15T13:07:19.532698Z",
+      "helplinesCheckedAt": "2026-12-16T06:50:04.231650Z",
+      "noticesCheckedAt": "2026-12-16T06:50:04.231650Z",
       "noticesStatus": "no-matching-items-in-checked-pages"
     },
     {
       "districtCode": "481",
       "districtName": "Latur",
       "website": "https://latur.gov.in/en/",
-      "checkedAt": "2026-12-15T13:07:19.532698Z",
-      "lastAttemptAt": "2026-12-15T13:07:19.532698Z",
+      "checkedAt": "2026-12-16T06:50:04.231650Z",
+      "lastAttemptAt": "2026-12-16T06:50:04.231650Z",
       "status": "checked",
       "helplines": [
         {
@@ -1571,89 +1580,43 @@
           "number": "155300",
           "numberPublished": "155300",
           "sourceUrl": "https://latur.gov.in/en/",
-          "checkedAt": "2026-12-15T13:07:19.532698Z",
+          "checkedAt": "2026-12-16T06:50:04.231650Z",
           "verification": "published-on-official-site",
           "operationallyTested": false
         }
       ],
-      "notices": [
-        {
-          "title": "Application form for the individual removal of silt from a lake",
-          "description": "Application form for the individual removal of silt from a lake",
-          "url": "https://cdn.s3waas.gov.in/s317e62166fc8586dfa4d1bc0e1742c08b/uploads/2026/10/17923018299576.pdf",
-          "sourceUrl": "https://latur.gov.in/en/notice_category/announcements/",
-          "documentUrl": "https://cdn.s3waas.gov.in/s317e62166fc8586dfa4d1bc0e1742c08b/uploads/2026/10/17923018299576.pdf",
-          "documents": [
-            {
-              "title": "View (32 KB)",
-              "url": "https://cdn.s3waas.gov.in/s317e62166fc8586dfa4d1bc0e1742c08b/uploads/2026/10/17923018299576.pdf"
-            }
-          ],
-          "startDate": "2026-10-16",
-          "endDate": "2026-12-31",
-          "id": "481-39a73ac56bbcca",
-          "category": "water",
-          "language": "en",
-          "kind": "official-notice",
-          "legalStatus": "not-assessed",
-          "checkedAt": "2026-12-15T13:07:19.532698Z",
-          "dateStatus": "dated",
-          "listingPeriodStatus": "open-or-unspecified"
-        },
-        {
-          "title": "Regarding the implementation of various provisions of the ‘Maharashtra Groundwater (Development and Management) Act, 2009’ in Latur district, in the context of drought conditions.",
-          "description": "",
-          "url": "https://cdn.s3waas.gov.in/s317e62166fc8586dfa4d1bc0e1742c08b/uploads/2026/10/17923016019150.pdf",
-          "sourceUrl": "https://latur.gov.in/en/notice_category/announcements/",
-          "documentUrl": "https://cdn.s3waas.gov.in/s317e62166fc8586dfa4d1bc0e1742c08b/uploads/2026/10/17923016019150.pdf",
-          "documents": [
-            {
-              "title": "View (116 KB)",
-              "url": "https://cdn.s3waas.gov.in/s317e62166fc8586dfa4d1bc0e1742c08b/uploads/2026/10/17923016019150.pdf"
-            }
-          ],
-          "startDate": "2026-10-15",
-          "endDate": "2026-12-31",
-          "id": "481-0b384719e75391",
-          "category": "water",
-          "language": "en",
-          "kind": "official-notice",
-          "legalStatus": "not-assessed",
-          "checkedAt": "2026-12-15T13:07:19.532698Z",
-          "dateStatus": "dated",
-          "listingPeriodStatus": "open-or-unspecified"
-        }
-      ],
+      "notices": [],
       "failures": [],
       "sources": [
         {
           "url": "https://latur.gov.in/en/",
-          "sha256": "8df88c6b5b9fa04202606c45deb5736ae6b2af2298c9b6dab5568ba83a09f70b",
-          "bytes": 196473,
+          "sha256": "9b6f0d28f75fe0ca31dcfefa7a889d767c02163617a06881b8cbf0d30baa88af",
+          "bytes": 196445,
           "role": "district-home"
         },
         {
           "url": "https://latur.gov.in/en/helpline/",
-          "sha256": "86fe2aa71d10199e9af4287abe765702c695d6e6ac9c0a1b10cccf69b8afd65c",
+          "sha256": "6f15e0a5b0cd24bc3b9bd403c819753184f055bb7014f4696472794712d24544",
           "bytes": 127178,
           "role": "helplines"
         },
         {
           "url": "https://latur.gov.in/en/notice_category/announcements/",
-          "sha256": "2b06999f30d4e5df970b3dcb451f76d9459f4de1a0b25fbded677823fddd27b2",
-          "bytes": 150506,
+          "sha256": "0201e0730f50e7bcae18b9953768eaee710bfcfd8f2ef7f29af22f2587f9d096",
+          "bytes": 149899,
           "role": "notices-archive"
         }
       ],
-      "helplinesCheckedAt": "2026-12-15T13:07:19.532698Z",
-      "noticesCheckedAt": "2026-12-15T13:07:19.532698Z"
+      "helplinesCheckedAt": "2026-12-16T06:50:04.231650Z",
+      "noticesCheckedAt": "2026-12-16T06:50:04.231650Z",
+      "noticesStatus": "no-matching-items-in-checked-pages"
     },
     {
       "districtCode": "482",
       "districtName": "Mumbai",
       "website": "https://mumbaicity.gov.in/",
-      "checkedAt": "2026-12-15T13:07:19.532698Z",
-      "lastAttemptAt": "2026-12-15T13:07:19.532698Z",
+      "checkedAt": "2026-12-16T06:50:04.231650Z",
+      "lastAttemptAt": "2026-12-16T06:50:04.231650Z",
       "status": "checked",
       "helplines": [
         {
@@ -1661,7 +1624,7 @@
           "number": "155300",
           "numberPublished": "155300",
           "sourceUrl": "https://mumbaicity.gov.in/",
-          "checkedAt": "2026-12-15T13:07:19.532698Z",
+          "checkedAt": "2026-12-16T06:50:04.231650Z",
           "verification": "published-on-official-site",
           "operationallyTested": false
         },
@@ -1670,7 +1633,7 @@
           "number": "1070",
           "numberPublished": "1070",
           "sourceUrl": "https://mumbaicity.gov.in/",
-          "checkedAt": "2026-12-15T13:07:19.532698Z",
+          "checkedAt": "2026-12-16T06:50:04.231650Z",
           "verification": "published-on-official-site",
           "operationallyTested": false
         },
@@ -1679,7 +1642,7 @@
           "number": "22664232",
           "numberPublished": "२२६६४२३२",
           "sourceUrl": "https://mumbaicity.gov.in/",
-          "checkedAt": "2026-12-15T13:07:19.532698Z",
+          "checkedAt": "2026-12-16T06:50:04.231650Z",
           "verification": "published-on-official-site",
           "operationallyTested": false
         },
@@ -1688,7 +1651,7 @@
           "number": "22694725",
           "numberPublished": "२२६९४७२५",
           "sourceUrl": "https://mumbaicity.gov.in/",
-          "checkedAt": "2026-12-15T13:07:19.532698Z",
+          "checkedAt": "2026-12-16T06:50:04.231650Z",
           "verification": "published-on-official-site",
           "operationallyTested": false
         },
@@ -1697,7 +1660,7 @@
           "number": "9833806409",
           "numberPublished": "९८३३८०६४०९",
           "sourceUrl": "https://mumbaicity.gov.in/",
-          "checkedAt": "2026-12-15T13:07:19.532698Z",
+          "checkedAt": "2026-12-16T06:50:04.231650Z",
           "verification": "published-on-official-site",
           "operationallyTested": false
         },
@@ -1706,7 +1669,7 @@
           "number": "27571516",
           "numberPublished": "२७५७१५१६",
           "sourceUrl": "https://mumbaicity.gov.in/",
-          "checkedAt": "2026-12-15T13:07:19.532698Z",
+          "checkedAt": "2026-12-16T06:50:04.231650Z",
           "verification": "published-on-official-site",
           "operationallyTested": false
         },
@@ -1715,7 +1678,7 @@
           "number": "27571517",
           "numberPublished": "२७५७१५१७",
           "sourceUrl": "https://mumbaicity.gov.in/",
-          "checkedAt": "2026-12-15T13:07:19.532698Z",
+          "checkedAt": "2026-12-16T06:50:04.231650Z",
           "verification": "published-on-official-site",
           "operationallyTested": false
         },
@@ -1724,7 +1687,7 @@
           "number": "22027990",
           "numberPublished": "२२०२७९९०",
           "sourceUrl": "https://mumbaicity.gov.in/",
-          "checkedAt": "2026-12-15T13:07:19.532698Z",
+          "checkedAt": "2026-12-16T06:50:04.231650Z",
           "verification": "published-on-official-site",
           "operationallyTested": false
         },
@@ -1733,7 +1696,7 @@
           "number": "22026712",
           "numberPublished": "२२०२६७१२",
           "sourceUrl": "https://mumbaicity.gov.in/",
-          "checkedAt": "2026-12-15T13:07:19.532698Z",
+          "checkedAt": "2026-12-16T06:50:04.231650Z",
           "verification": "published-on-official-site",
           "operationallyTested": false
         },
@@ -1742,7 +1705,7 @@
           "number": "23085991",
           "numberPublished": "२३०८५९९१",
           "sourceUrl": "https://mumbaicity.gov.in/",
-          "checkedAt": "2026-12-15T13:07:19.532698Z",
+          "checkedAt": "2026-12-16T06:50:04.231650Z",
           "verification": "published-on-official-site",
           "operationallyTested": false
         },
@@ -1751,7 +1714,7 @@
           "number": "23085992",
           "numberPublished": "२३०८५९९२",
           "sourceUrl": "https://mumbaicity.gov.in/",
-          "checkedAt": "2026-12-15T13:07:19.532698Z",
+          "checkedAt": "2026-12-16T06:50:04.231650Z",
           "verification": "published-on-official-site",
           "operationallyTested": false
         },
@@ -1760,7 +1723,7 @@
           "number": "22150431",
           "numberPublished": "२२१५०४३१",
           "sourceUrl": "https://mumbaicity.gov.in/",
-          "checkedAt": "2026-12-15T13:07:19.532698Z",
+          "checkedAt": "2026-12-16T06:50:04.231650Z",
           "verification": "published-on-official-site",
           "operationallyTested": false
         }
@@ -1785,7 +1748,7 @@
           "language": "mr",
           "kind": "official-notice",
           "legalStatus": "not-assessed",
-          "checkedAt": "2026-12-15T13:07:19.532698Z",
+          "checkedAt": "2026-12-16T06:50:04.231650Z",
           "dateStatus": "dated",
           "listingPeriodStatus": "open-or-unspecified"
         }
@@ -1794,7 +1757,7 @@
       "sources": [
         {
           "url": "https://mumbaicity.gov.in/",
-          "sha256": "17e2a3613b7785e36dbb7308eda2e6cb2d52a458eab29797c3fc643429ebb10a",
+          "sha256": "ddb7e84e273159c0aa85cd712da4033f660473a5d4eb37b3af78eea9c13e9787",
           "bytes": 258841,
           "role": "district-home"
         },
@@ -1817,15 +1780,15 @@
           "role": "notice-detail"
         }
       ],
-      "helplinesCheckedAt": "2026-12-15T13:07:19.532698Z",
-      "noticesCheckedAt": "2026-12-15T13:07:19.532698Z"
+      "helplinesCheckedAt": "2026-12-16T06:50:04.231650Z",
+      "noticesCheckedAt": "2026-12-16T06:50:04.231650Z"
     },
     {
       "districtCode": "483",
       "districtName": "Mumbai Suburban",
       "website": "https://mumbaisuburban.gov.in/",
-      "checkedAt": "2026-12-15T13:07:19.532698Z",
-      "lastAttemptAt": "2026-12-15T13:07:19.532698Z",
+      "checkedAt": "2026-12-16T06:50:04.231650Z",
+      "lastAttemptAt": "2026-12-16T06:50:04.231650Z",
       "status": "checked",
       "helplines": [
         {
@@ -1833,7 +1796,7 @@
           "number": "155300",
           "numberPublished": "155300",
           "sourceUrl": "https://mumbaisuburban.gov.in/",
-          "checkedAt": "2026-12-15T13:07:19.532698Z",
+          "checkedAt": "2026-12-16T06:50:04.231650Z",
           "verification": "published-on-official-site",
           "operationallyTested": false
         },
@@ -1842,7 +1805,7 @@
           "number": "1070",
           "numberPublished": "1070",
           "sourceUrl": "https://mumbaisuburban.gov.in/",
-          "checkedAt": "2026-12-15T13:07:19.532698Z",
+          "checkedAt": "2026-12-16T06:50:04.231650Z",
           "verification": "published-on-official-site",
           "operationallyTested": false
         },
@@ -1851,7 +1814,7 @@
           "number": "1916",
           "numberPublished": "1916",
           "sourceUrl": "https://mumbaisuburban.gov.in/en/helpline/",
-          "checkedAt": "2026-12-15T13:07:19.532698Z",
+          "checkedAt": "2026-12-16T06:50:04.231650Z",
           "verification": "published-on-official-site",
           "operationallyTested": false
         },
@@ -1860,7 +1823,7 @@
           "number": "22694725",
           "numberPublished": "22694725",
           "sourceUrl": "https://mumbaisuburban.gov.in/en/helpline/",
-          "checkedAt": "2026-12-15T13:07:19.532698Z",
+          "checkedAt": "2026-12-16T06:50:04.231650Z",
           "verification": "published-on-official-site",
           "operationallyTested": false
         },
@@ -1869,7 +1832,7 @@
           "number": "22704403",
           "numberPublished": "22704403",
           "sourceUrl": "https://mumbaisuburban.gov.in/en/helpline/",
-          "checkedAt": "2026-12-15T13:07:19.532698Z",
+          "checkedAt": "2026-12-16T06:50:04.231650Z",
           "verification": "published-on-official-site",
           "operationallyTested": false
         },
@@ -1878,7 +1841,7 @@
           "number": "22694719",
           "numberPublished": "22694719",
           "sourceUrl": "https://mumbaisuburban.gov.in/en/helpline/",
-          "checkedAt": "2026-12-15T13:07:19.532698Z",
+          "checkedAt": "2026-12-16T06:50:04.231650Z",
           "verification": "published-on-official-site",
           "operationallyTested": false
         },
@@ -1887,7 +1850,7 @@
           "number": "22620251",
           "numberPublished": "22620251",
           "sourceUrl": "https://mumbaisuburban.gov.in/en/helpline/",
-          "checkedAt": "2026-12-15T13:07:19.532698Z",
+          "checkedAt": "2026-12-16T06:50:04.231650Z",
           "verification": "published-on-official-site",
           "operationallyTested": false
         },
@@ -1896,7 +1859,7 @@
           "number": "9833806409",
           "numberPublished": "9833806409",
           "sourceUrl": "https://mumbaisuburban.gov.in/en/helpline/",
-          "checkedAt": "2026-12-15T13:07:19.532698Z",
+          "checkedAt": "2026-12-16T06:50:04.231650Z",
           "verification": "published-on-official-site",
           "operationallyTested": false
         },
@@ -1905,7 +1868,7 @@
           "number": "22027990",
           "numberPublished": "22027990",
           "sourceUrl": "https://mumbaisuburban.gov.in/en/helpline/",
-          "checkedAt": "2026-12-15T13:07:19.532698Z",
+          "checkedAt": "2026-12-16T06:50:04.231650Z",
           "verification": "published-on-official-site",
           "operationallyTested": false
         },
@@ -1914,7 +1877,7 @@
           "number": "9321587143",
           "numberPublished": "9321587143",
           "sourceUrl": "https://mumbaisuburban.gov.in/en/helpline/",
-          "checkedAt": "2026-12-15T13:07:19.532698Z",
+          "checkedAt": "2026-12-16T06:50:04.231650Z",
           "verification": "published-on-official-site",
           "operationallyTested": false
         },
@@ -1923,7 +1886,7 @@
           "number": "011-23092923",
           "numberPublished": "011-23092923",
           "sourceUrl": "https://mumbaisuburban.gov.in/en/helpline/",
-          "checkedAt": "2026-12-15T13:07:19.532698Z",
+          "checkedAt": "2026-12-16T06:50:04.231650Z",
           "verification": "published-on-official-site",
           "operationallyTested": false
         },
@@ -1932,7 +1895,7 @@
           "number": "011-23093054",
           "numberPublished": "011-23093054",
           "sourceUrl": "https://mumbaisuburban.gov.in/en/helpline/",
-          "checkedAt": "2026-12-15T13:07:19.532698Z",
+          "checkedAt": "2026-12-16T06:50:04.231650Z",
           "verification": "published-on-official-site",
           "operationallyTested": false
         },
@@ -1941,7 +1904,7 @@
           "number": "011-29092885",
           "numberPublished": "011-29092885",
           "sourceUrl": "https://mumbaisuburban.gov.in/en/helpline/",
-          "checkedAt": "2026-12-15T13:07:19.532698Z",
+          "checkedAt": "2026-12-16T06:50:04.231650Z",
           "verification": "published-on-official-site",
           "operationallyTested": false
         },
@@ -1950,7 +1913,7 @@
           "number": "011-23092763",
           "numberPublished": "011-23092763",
           "sourceUrl": "https://mumbaisuburban.gov.in/en/helpline/",
-          "checkedAt": "2026-12-15T13:07:19.532698Z",
+          "checkedAt": "2026-12-16T06:50:04.231650Z",
           "verification": "published-on-official-site",
           "operationallyTested": false
         }
@@ -1960,8 +1923,8 @@
       "sources": [
         {
           "url": "https://mumbaisuburban.gov.in/",
-          "sha256": "5cb38169bbec6160e66fc12498a36fdb2d8df1164c43055912e262c7fafe5b60",
-          "bytes": 243577,
+          "sha256": "0e49e3c686858cab3543a18867a4883baf037217ef84ea378a48971883299048",
+          "bytes": 241541,
           "role": "district-home"
         },
         {
@@ -1977,16 +1940,16 @@
           "role": "notices-archive"
         }
       ],
-      "helplinesCheckedAt": "2026-12-15T13:07:19.532698Z",
-      "noticesCheckedAt": "2026-12-15T13:07:19.532698Z",
+      "helplinesCheckedAt": "2026-12-16T06:50:04.231650Z",
+      "noticesCheckedAt": "2026-12-16T06:50:04.231650Z",
       "noticesStatus": "no-matching-items-in-checked-pages"
     },
     {
       "districtCode": "484",
       "districtName": "Nagpur",
       "website": "https://nagpur.gov.in/",
-      "checkedAt": "2026-12-15T13:07:19.532698Z",
-      "lastAttemptAt": "2026-12-15T13:07:19.532698Z",
+      "checkedAt": "2026-12-16T06:50:04.231650Z",
+      "lastAttemptAt": "2026-12-16T06:50:04.231650Z",
       "status": "checked",
       "helplines": [
         {
@@ -1994,7 +1957,7 @@
           "number": "0712-2562668",
           "numberPublished": "0712-2562668",
           "sourceUrl": "https://nagpur.gov.in/",
-          "checkedAt": "2026-12-15T13:07:19.532698Z",
+          "checkedAt": "2026-12-16T06:50:04.231650Z",
           "verification": "published-on-official-site",
           "operationallyTested": false
         },
@@ -2003,7 +1966,7 @@
           "number": "155300",
           "numberPublished": "155300",
           "sourceUrl": "https://nagpur.gov.in/",
-          "checkedAt": "2026-12-15T13:07:19.532698Z",
+          "checkedAt": "2026-12-16T06:50:04.231650Z",
           "verification": "published-on-official-site",
           "operationallyTested": false
         }
@@ -2028,7 +1991,7 @@
           "language": "en",
           "kind": "official-notice",
           "legalStatus": "not-assessed",
-          "checkedAt": "2026-12-15T13:07:19.532698Z",
+          "checkedAt": "2026-12-16T06:50:04.231650Z",
           "dateStatus": "dated",
           "listingPeriodStatus": "open-or-unspecified"
         },
@@ -2051,7 +2014,7 @@
           "language": "en",
           "kind": "official-notice",
           "legalStatus": "not-assessed",
-          "checkedAt": "2026-12-15T13:07:19.532698Z",
+          "checkedAt": "2026-12-16T06:50:04.231650Z",
           "dateStatus": "dated",
           "listingPeriodStatus": "open-or-unspecified"
         }
@@ -2060,8 +2023,8 @@
       "sources": [
         {
           "url": "https://nagpur.gov.in/",
-          "sha256": "feebb7c7f4864f5775d9a8fb89283567f9becaf84bc4e3ca315d0d0b01c8698f",
-          "bytes": 218381,
+          "sha256": "da43441c36c64e62eb0b521b940f76f742ac0351547d0e50c246ca812b6c337b",
+          "bytes": 217947,
           "role": "district-home"
         },
         {
@@ -2089,15 +2052,15 @@
           "role": "notice-detail"
         }
       ],
-      "helplinesCheckedAt": "2026-12-15T13:07:19.532698Z",
-      "noticesCheckedAt": "2026-12-15T13:07:19.532698Z"
+      "helplinesCheckedAt": "2026-12-16T06:50:04.231650Z",
+      "noticesCheckedAt": "2026-12-16T06:50:04.231650Z"
     },
     {
       "districtCode": "485",
       "districtName": "Nanded",
       "website": "https://nanded.gov.in/",
-      "checkedAt": "2026-12-15T13:07:19.532698Z",
-      "lastAttemptAt": "2026-12-15T13:07:19.532698Z",
+      "checkedAt": "2026-12-16T06:50:04.231650Z",
+      "lastAttemptAt": "2026-12-16T06:50:04.231650Z",
       "status": "checked",
       "helplines": [
         {
@@ -2105,7 +2068,7 @@
           "number": "02462-262626",
           "numberPublished": "02462-262626",
           "sourceUrl": "https://nanded.gov.in/",
-          "checkedAt": "2026-12-15T13:07:19.532698Z",
+          "checkedAt": "2026-12-16T06:50:04.231650Z",
           "verification": "published-on-official-site",
           "operationallyTested": false
         },
@@ -2114,7 +2077,7 @@
           "number": "155300",
           "numberPublished": "155300",
           "sourceUrl": "https://nanded.gov.in/",
-          "checkedAt": "2026-12-15T13:07:19.532698Z",
+          "checkedAt": "2026-12-16T06:50:04.231650Z",
           "verification": "published-on-official-site",
           "operationallyTested": false
         },
@@ -2123,7 +2086,7 @@
           "number": "02462-233577",
           "numberPublished": "02462-233577",
           "sourceUrl": "https://nanded.gov.in/en/helpline/",
-          "checkedAt": "2026-12-15T13:07:19.532698Z",
+          "checkedAt": "2026-12-16T06:50:04.231650Z",
           "verification": "published-on-official-site",
           "operationallyTested": false
         },
@@ -2132,7 +2095,7 @@
           "number": "1551",
           "numberPublished": "1551",
           "sourceUrl": "https://nanded.gov.in/en/helpline/",
-          "checkedAt": "2026-12-15T13:07:19.532698Z",
+          "checkedAt": "2026-12-16T06:50:04.231650Z",
           "verification": "published-on-official-site",
           "operationallyTested": false
         },
@@ -2141,7 +2104,7 @@
           "number": "1070",
           "numberPublished": "1070",
           "sourceUrl": "https://nanded.gov.in/en/helpline/",
-          "checkedAt": "2026-12-15T13:07:19.532698Z",
+          "checkedAt": "2026-12-16T06:50:04.231650Z",
           "verification": "published-on-official-site",
           "operationallyTested": false
         }
@@ -2166,30 +2129,7 @@
           "language": "mr",
           "kind": "official-notice",
           "legalStatus": "not-assessed",
-          "checkedAt": "2026-12-15T13:07:19.532698Z",
-          "dateStatus": "dated",
-          "listingPeriodStatus": "open-or-unspecified"
-        },
-        {
-          "title": "नांदेड जिल्ह्यातील गावे आणि नगरपालिका क्षेत्रांमध्ये टँकरद्वारे पिण्याच्या पाण्याचा पुरवठा",
-          "description": "नांदेड जिल्ह्यातील गावे आणि नगरपालिका क्षेत्रांमध्ये टँकरद्वारे पिण्याच्या पाण्याचा पुरवठा",
-          "url": "https://nanded.gov.in/notice/%e0%a4%a8%e0%a4%be%e0%a4%82%e0%a4%a6%e0%a5%87%e0%a4%a1-%e0%a4%9c%e0%a4%bf%e0%a4%b2%e0%a5%8d%e0%a4%b9%e0%a5%8d%e0%a4%af%e0%a4%be%e0%a4%a4%e0%a5%80%e0%a4%b2-%e0%a4%97%e0%a4%be%e0%a4%b5%e0%a5%87-2/",
-          "sourceUrl": "https://nanded.gov.in/notice/%e0%a4%a8%e0%a4%be%e0%a4%82%e0%a4%a6%e0%a5%87%e0%a4%a1-%e0%a4%9c%e0%a4%bf%e0%a4%b2%e0%a5%8d%e0%a4%b9%e0%a5%8d%e0%a4%af%e0%a4%be%e0%a4%a4%e0%a5%80%e0%a4%b2-%e0%a4%97%e0%a4%be%e0%a4%b5%e0%a5%87-2/",
-          "documentUrl": "https://cdn.s3waas.gov.in/s32b24d495052a8ce66358eb576b8912c8/uploads/2026/12/17968178269002.pdf",
-          "documents": [
-            {
-              "title": "पहा (3 MB)",
-              "url": "https://cdn.s3waas.gov.in/s32b24d495052a8ce66358eb576b8912c8/uploads/2026/12/17968178269002.pdf"
-            }
-          ],
-          "startDate": "2026-12-09",
-          "endDate": "2026-12-15",
-          "id": "485-874818d59ad470",
-          "category": "public-support",
-          "language": "mr",
-          "kind": "official-notice",
-          "legalStatus": "not-assessed",
-          "checkedAt": "2026-12-15T13:07:19.532698Z",
+          "checkedAt": "2026-12-16T06:50:04.231650Z",
           "dateStatus": "dated",
           "listingPeriodStatus": "open-or-unspecified"
         },
@@ -2212,7 +2152,7 @@
           "language": "en",
           "kind": "official-notice",
           "legalStatus": "not-assessed",
-          "checkedAt": "2026-12-15T13:07:19.532698Z",
+          "checkedAt": "2026-12-16T06:50:04.231650Z",
           "dateStatus": "dated",
           "listingPeriodStatus": "open-or-unspecified"
         }
@@ -2221,44 +2161,38 @@
       "sources": [
         {
           "url": "https://nanded.gov.in/",
-          "sha256": "67bcb160a4d99191876c8d5e86ca958f8a797a6987ba0ff7e09548dcb2554076",
-          "bytes": 241671,
+          "sha256": "5b6bd3de48ad1e780c975df39d6b18428cae057959edeaa66e9432bbd8761ca5",
+          "bytes": 241675,
           "role": "district-home"
         },
         {
           "url": "https://nanded.gov.in/en/helpline/",
-          "sha256": "56c363d71eda1200793bbeccb87790342ee298e5f0643097208c4fff8b37c5b1",
+          "sha256": "fc8a69a8d08ad6acc4e3f0399db2551937640727df2efa68ca7241c5b1adc246",
           "bytes": 137298,
           "role": "helplines"
         },
         {
           "url": "https://nanded.gov.in/en/notice_category/announcements/",
-          "sha256": "d31042e92cb9e6c10153e65767add4eb4440437d81c55b4c81b7f00711581729",
+          "sha256": "b08d06e68b9641db09b867d85366451b029a73a8fcf2eb31d7fe0844b9f83aa3",
           "bytes": 160882,
           "role": "notices-archive"
         },
         {
           "url": "https://nanded.gov.in/notice/%e0%a4%9c%e0%a4%be%e0%a4%b9%e0%a5%80%e0%a4%b0-%e0%a4%aa%e0%a5%8d%e0%a4%b0%e0%a4%95%e0%a4%9f%e0%a4%a8-%e0%a4%ab%e0%a5%87%e0%a4%b0-%e0%a4%a8%e0%a4%bf%e0%a4%b5%e0%a4%bf%e0%a4%a6%e0%a4%be-%e0%a4%b8/",
-          "sha256": "297bbfc1b9ee11d63669825f35a17e60a7f44ad3f0ac6f2a2aaed54b6bdf957b",
+          "sha256": "82c289731196163d30964be348bb0562b0b2874857bacaf12e170a00b02112a8",
           "bytes": 154226,
-          "role": "notice-detail"
-        },
-        {
-          "url": "https://nanded.gov.in/notice/%e0%a4%a8%e0%a4%be%e0%a4%82%e0%a4%a6%e0%a5%87%e0%a4%a1-%e0%a4%9c%e0%a4%bf%e0%a4%b2%e0%a5%8d%e0%a4%b9%e0%a5%8d%e0%a4%af%e0%a4%be%e0%a4%a4%e0%a5%80%e0%a4%b2-%e0%a4%97%e0%a4%be%e0%a4%b5%e0%a5%87-2/",
-          "sha256": "14269505f7908cd9842c82d165819b573a554d71eff174a1f22ce35f9fc99141",
-          "bytes": 154217,
           "role": "notice-detail"
         }
       ],
-      "helplinesCheckedAt": "2026-12-15T13:07:19.532698Z",
-      "noticesCheckedAt": "2026-12-15T13:07:19.532698Z"
+      "helplinesCheckedAt": "2026-12-16T06:50:04.231650Z",
+      "noticesCheckedAt": "2026-12-16T06:50:04.231650Z"
     },
     {
       "districtCode": "486",
       "districtName": "Nandurbar",
       "website": "https://nandurbar.gov.in/",
-      "checkedAt": "2026-12-15T13:07:19.532698Z",
-      "lastAttemptAt": "2026-12-15T13:07:19.532698Z",
+      "checkedAt": "2026-12-16T06:50:04.231650Z",
+      "lastAttemptAt": "2026-12-16T06:50:04.231650Z",
       "status": "checked",
       "helplines": [
         {
@@ -2266,7 +2200,7 @@
           "number": "155300",
           "numberPublished": "155300",
           "sourceUrl": "https://nandurbar.gov.in/",
-          "checkedAt": "2026-12-15T13:07:19.532698Z",
+          "checkedAt": "2026-12-16T06:50:04.231650Z",
           "verification": "published-on-official-site",
           "operationallyTested": false
         },
@@ -2275,7 +2209,7 @@
           "number": "1077",
           "numberPublished": "1077",
           "sourceUrl": "https://nandurbar.gov.in/",
-          "checkedAt": "2026-12-15T13:07:19.532698Z",
+          "checkedAt": "2026-12-16T06:50:04.231650Z",
           "verification": "published-on-official-site",
           "operationallyTested": false
         },
@@ -2284,7 +2218,7 @@
           "number": "02564 210006",
           "numberPublished": "02564 210006",
           "sourceUrl": "https://nandurbar.gov.in/en/helpline/",
-          "checkedAt": "2026-12-15T13:07:19.532698Z",
+          "checkedAt": "2026-12-16T06:50:04.231650Z",
           "verification": "published-on-official-site",
           "operationallyTested": false
         }
@@ -2309,7 +2243,7 @@
           "language": "mr",
           "kind": "official-notice",
           "legalStatus": "not-assessed",
-          "checkedAt": "2026-12-15T13:07:19.532698Z",
+          "checkedAt": "2026-12-16T06:50:04.231650Z",
           "dateStatus": "dated",
           "listingPeriodStatus": "open-or-unspecified"
         }
@@ -2341,15 +2275,15 @@
           "role": "notice-detail"
         }
       ],
-      "helplinesCheckedAt": "2026-12-15T13:07:19.532698Z",
-      "noticesCheckedAt": "2026-12-15T13:07:19.532698Z"
+      "helplinesCheckedAt": "2026-12-16T06:50:04.231650Z",
+      "noticesCheckedAt": "2026-12-16T06:50:04.231650Z"
     },
     {
       "districtCode": "487",
       "districtName": "Nashik",
       "website": "https://nashik.gov.in/",
-      "checkedAt": "2026-12-15T13:07:19.532698Z",
-      "lastAttemptAt": "2026-12-15T13:07:19.532698Z",
+      "checkedAt": "2026-12-16T06:50:04.231650Z",
+      "lastAttemptAt": "2026-12-16T06:50:04.231650Z",
       "status": "checked",
       "helplines": [
         {
@@ -2357,7 +2291,7 @@
           "number": "18001208040",
           "numberPublished": "18001208040",
           "sourceUrl": "https://nashik.gov.in/",
-          "checkedAt": "2026-12-15T13:07:19.532698Z",
+          "checkedAt": "2026-12-16T06:50:04.231650Z",
           "verification": "published-on-official-site",
           "operationallyTested": false
         },
@@ -2366,7 +2300,7 @@
           "number": "011-23381092",
           "numberPublished": "011-23381092",
           "sourceUrl": "https://nashik.gov.in/",
-          "checkedAt": "2026-12-15T13:07:19.532698Z",
+          "checkedAt": "2026-12-16T06:50:04.231650Z",
           "verification": "published-on-official-site",
           "operationallyTested": false
         },
@@ -2375,7 +2309,7 @@
           "number": "1077",
           "numberPublished": "1077",
           "sourceUrl": "https://nashik.gov.in/en/helpline-3/",
-          "checkedAt": "2026-12-15T13:07:19.532698Z",
+          "checkedAt": "2026-12-16T06:50:04.231650Z",
           "verification": "published-on-official-site",
           "operationallyTested": false
         }
@@ -2385,8 +2319,8 @@
       "sources": [
         {
           "url": "https://nashik.gov.in/",
-          "sha256": "b66301cb48bcd6f4645fff02f3cea2d486c5f00b8fb3ae810daae3571960f792",
-          "bytes": 251800,
+          "sha256": "8b83b3bdf9814d9113e2be5005052ec2591039b6ad4614928dd28d400cb1dd60",
+          "bytes": 252309,
           "role": "district-home"
         },
         {
@@ -2402,24 +2336,24 @@
           "role": "notices-archive"
         }
       ],
-      "helplinesCheckedAt": "2026-12-15T13:07:19.532698Z",
-      "noticesCheckedAt": "2026-12-15T13:07:19.532698Z",
+      "helplinesCheckedAt": "2026-12-16T06:50:04.231650Z",
+      "noticesCheckedAt": "2026-12-16T06:50:04.231650Z",
       "noticesStatus": "no-matching-items-in-checked-pages"
     },
     {
       "districtCode": "488",
       "districtName": "Dharashiv",
       "website": "https://dharashiv.maharashtra.gov.in/",
-      "checkedAt": "2026-12-15T13:07:19.532698Z",
-      "lastAttemptAt": "2026-12-15T13:07:19.532698Z",
-      "status": "stale-partial",
+      "checkedAt": "2026-12-16T06:50:04.231650Z",
+      "lastAttemptAt": "2026-12-16T06:50:04.231650Z",
+      "status": "checked",
       "helplines": [
         {
           "label": "Collector & DM",
           "number": "02472-224501",
           "numberPublished": "02472-224501",
           "sourceUrl": "https://dharashiv.maharashtra.gov.in/government-offices/",
-          "checkedAt": "2026-12-15T11:02:26.425624Z",
+          "checkedAt": "2026-12-16T06:50:04.231650Z",
           "verification": "published-on-official-site",
           "operationallyTested": false
         },
@@ -2428,7 +2362,7 @@
           "number": "02472-227303",
           "numberPublished": "02472-227303",
           "sourceUrl": "https://dharashiv.maharashtra.gov.in/government-offices/",
-          "checkedAt": "2026-12-15T11:02:26.425624Z",
+          "checkedAt": "2026-12-16T06:50:04.231650Z",
           "verification": "published-on-official-site",
           "operationallyTested": false
         },
@@ -2437,7 +2371,7 @@
           "number": "02472-227301",
           "numberPublished": "02472-227301",
           "sourceUrl": "https://dharashiv.maharashtra.gov.in/government-offices/",
-          "checkedAt": "2026-12-15T11:02:26.425624Z",
+          "checkedAt": "2026-12-16T06:50:04.231650Z",
           "verification": "published-on-official-site",
           "operationallyTested": false
         },
@@ -2446,7 +2380,7 @@
           "number": "02472-226180",
           "numberPublished": "02472-226180",
           "sourceUrl": "https://dharashiv.maharashtra.gov.in/government-offices/",
-          "checkedAt": "2026-12-15T11:02:26.425624Z",
+          "checkedAt": "2026-12-16T06:50:04.231650Z",
           "verification": "published-on-official-site",
           "operationallyTested": false
         },
@@ -2455,7 +2389,7 @@
           "number": "02472-225619",
           "numberPublished": "02472-225619",
           "sourceUrl": "https://dharashiv.maharashtra.gov.in/government-offices/",
-          "checkedAt": "2026-12-15T11:02:26.425624Z",
+          "checkedAt": "2026-12-16T06:50:04.231650Z",
           "verification": "published-on-official-site",
           "operationallyTested": false
         },
@@ -2464,7 +2398,7 @@
           "number": "02472-222716",
           "numberPublished": "02472-222716",
           "sourceUrl": "https://dharashiv.maharashtra.gov.in/government-offices/",
-          "checkedAt": "2026-12-15T11:02:26.425624Z",
+          "checkedAt": "2026-12-16T06:50:04.231650Z",
           "verification": "published-on-official-site",
           "operationallyTested": false
         }
@@ -2489,7 +2423,7 @@
           "language": "en",
           "kind": "official-notice",
           "legalStatus": "not-assessed",
-          "checkedAt": "2026-12-15T11:02:26.425624Z",
+          "checkedAt": "2026-12-16T06:50:04.231650Z",
           "dateStatus": "dated",
           "listingPeriodStatus": "open-or-unspecified"
         },
@@ -2512,7 +2446,7 @@
           "language": "en",
           "kind": "official-notice",
           "legalStatus": "not-assessed",
-          "checkedAt": "2026-12-15T11:02:26.425624Z",
+          "checkedAt": "2026-12-16T06:50:04.231650Z",
           "dateStatus": "dated",
           "listingPeriodStatus": "open-or-unspecified"
         },
@@ -2535,7 +2469,7 @@
           "language": "en",
           "kind": "official-notice",
           "legalStatus": "not-assessed",
-          "checkedAt": "2026-12-15T11:02:26.425624Z",
+          "checkedAt": "2026-12-16T06:50:04.231650Z",
           "dateStatus": "dated",
           "listingPeriodStatus": "open-or-unspecified"
         },
@@ -2558,7 +2492,7 @@
           "language": "en",
           "kind": "official-notice",
           "legalStatus": "not-assessed",
-          "checkedAt": "2026-12-15T11:02:26.425624Z",
+          "checkedAt": "2026-12-16T06:50:04.231650Z",
           "dateStatus": "dated",
           "listingPeriodStatus": "open-or-unspecified"
         },
@@ -2581,7 +2515,7 @@
           "language": "en",
           "kind": "official-notice",
           "legalStatus": "not-assessed",
-          "checkedAt": "2026-12-15T11:02:26.425624Z",
+          "checkedAt": "2026-12-16T06:50:04.231650Z",
           "dateStatus": "dated",
           "listingPeriodStatus": "open-or-unspecified"
         },
@@ -2604,7 +2538,7 @@
           "language": "en",
           "kind": "official-notice",
           "legalStatus": "not-assessed",
-          "checkedAt": "2026-12-15T11:02:26.425624Z",
+          "checkedAt": "2026-12-16T06:50:04.231650Z",
           "dateStatus": "dated",
           "listingPeriodStatus": "open-or-unspecified"
         },
@@ -2627,61 +2561,47 @@
           "language": "en",
           "kind": "official-notice",
           "legalStatus": "not-assessed",
-          "checkedAt": "2026-12-15T11:02:26.425624Z",
+          "checkedAt": "2026-12-16T06:50:04.231650Z",
           "dateStatus": "dated",
           "listingPeriodStatus": "open-or-unspecified"
         }
       ],
-      "failures": [
-        {
-          "section": "home",
-          "url": "https://dharashiv.maharashtra.gov.in/",
-          "error": "<urlopen error [Errno -2] Name or service not known>"
-        }
-      ],
+      "failures": [],
       "sources": [
         {
           "url": "https://dharashiv.maharashtra.gov.in/",
-          "sha256": "9c37fead1e119c9612bcfc6495f7101b660750ebc5616785400fb91951c96869",
+          "sha256": "f5e49cf78b78f9c37b9fa24cc701d9321d7dd581c4fe7ca2c32db98eaaf986e7",
           "bytes": 181645,
-          "role": "district-home",
-          "retainedLastGood": true
+          "role": "district-home"
         },
         {
           "url": "https://dharashiv.maharashtra.gov.in/helpline/",
           "sha256": "e2dca389ff8fa69756ce96e1d5fd342c11bfcefdae25daf43e0fb6f735ba0cda",
           "bytes": 124936,
-          "role": "helplines",
-          "retainedLastGood": true
+          "role": "helplines"
         },
         {
           "url": "https://dharashiv.maharashtra.gov.in/government-offices/",
           "sha256": "fd0d8d5795a8670840dd4465287be2c49116e1ec092bc2af82cb05bb44f3e210",
           "bytes": 150338,
-          "role": "helplines",
-          "retainedLastGood": true
+          "role": "helplines"
         },
         {
           "url": "https://dharashiv.maharashtra.gov.in/notice_category/announcements/",
           "sha256": "b2efe4cbaeb5f67079dc4d811fd5d020eb40aa648403145bd040418fa0101650",
           "bytes": 150882,
-          "role": "notices-archive",
-          "retainedLastGood": true
+          "role": "notices-archive"
         }
       ],
-      "helplinesCheckedAt": "2026-12-15T11:02:26.425624Z",
-      "noticesCheckedAt": "2026-12-15T11:02:26.425624Z",
-      "retainedLastGood": [
-        "helplines",
-        "notices"
-      ]
+      "helplinesCheckedAt": "2026-12-16T06:50:04.231650Z",
+      "noticesCheckedAt": "2026-12-16T06:50:04.231650Z"
     },
     {
       "districtCode": "489",
       "districtName": "Parbhani",
       "website": "https://parbhani.gov.in/",
-      "checkedAt": "2026-12-15T13:07:19.532698Z",
-      "lastAttemptAt": "2026-12-15T13:07:19.532698Z",
+      "checkedAt": "2026-12-16T06:50:04.231650Z",
+      "lastAttemptAt": "2026-12-16T06:50:04.231650Z",
       "status": "checked",
       "helplines": [
         {
@@ -2689,7 +2609,7 @@
           "number": "1077",
           "numberPublished": "१०७७",
           "sourceUrl": "https://parbhani.gov.in/",
-          "checkedAt": "2026-12-15T13:07:19.532698Z",
+          "checkedAt": "2026-12-16T06:50:04.231650Z",
           "verification": "published-on-official-site",
           "operationallyTested": false
         },
@@ -2698,7 +2618,7 @@
           "number": "011-1078",
           "numberPublished": "011-1078",
           "sourceUrl": "https://parbhani.gov.in/en/helpline/",
-          "checkedAt": "2026-12-15T13:07:19.532698Z",
+          "checkedAt": "2026-12-16T06:50:04.231650Z",
           "verification": "published-on-official-site",
           "operationallyTested": false
         },
@@ -2707,7 +2627,7 @@
           "number": "022-22027990",
           "numberPublished": "022-22027990",
           "sourceUrl": "https://parbhani.gov.in/en/helpline/",
-          "checkedAt": "2026-12-15T13:07:19.532698Z",
+          "checkedAt": "2026-12-16T06:50:04.231650Z",
           "verification": "published-on-official-site",
           "operationallyTested": false
         },
@@ -2716,7 +2636,7 @@
           "number": "02452-226400",
           "numberPublished": "02452-226400",
           "sourceUrl": "https://parbhani.gov.in/en/helpline/",
-          "checkedAt": "2026-12-15T13:07:19.532698Z",
+          "checkedAt": "2026-12-16T06:50:04.231650Z",
           "verification": "published-on-official-site",
           "operationallyTested": false
         },
@@ -2725,7 +2645,7 @@
           "number": "02452-222 425",
           "numberPublished": "02452-222 425",
           "sourceUrl": "https://parbhani.gov.in/en/helpline/",
-          "checkedAt": "2026-12-15T13:07:19.532698Z",
+          "checkedAt": "2026-12-16T06:50:04.231650Z",
           "verification": "published-on-official-site",
           "operationallyTested": false
         },
@@ -2734,7 +2654,7 @@
           "number": "1800-233-1368",
           "numberPublished": "1800-233-1368",
           "sourceUrl": "https://parbhani.gov.in/en/helpline/",
-          "checkedAt": "2026-12-15T13:07:19.532698Z",
+          "checkedAt": "2026-12-16T06:50:04.231650Z",
           "verification": "published-on-official-site",
           "operationallyTested": false
         },
@@ -2743,7 +2663,7 @@
           "number": "1800-233-1285",
           "numberPublished": "1800-233-1285",
           "sourceUrl": "https://parbhani.gov.in/en/helpline/",
-          "checkedAt": "2026-12-15T13:07:19.532698Z",
+          "checkedAt": "2026-12-16T06:50:04.231650Z",
           "verification": "published-on-official-site",
           "operationallyTested": false
         }
@@ -2768,7 +2688,7 @@
           "language": "en",
           "kind": "official-notice",
           "legalStatus": "not-assessed",
-          "checkedAt": "2026-12-15T13:07:19.532698Z",
+          "checkedAt": "2026-12-16T06:50:04.231650Z",
           "dateStatus": "dated",
           "listingPeriodStatus": "open-or-unspecified"
         }
@@ -2777,32 +2697,32 @@
       "sources": [
         {
           "url": "https://parbhani.gov.in/",
-          "sha256": "9a3f78e9947d42a7d4dc3dd67a3fd3824767b302a08a9df3cc20e62bc8457fbc",
-          "bytes": 219509,
+          "sha256": "ccf8e555b33a79fd46ea66e5f390759e49b7240d25459f7148bcb74f7aa38512",
+          "bytes": 222134,
           "role": "district-home"
         },
         {
           "url": "https://parbhani.gov.in/en/helpline/",
-          "sha256": "40468ac3c1d37ff5cd26fc27f0e48ca039041f4f42b2bb70abaaccc95dc17f9f",
-          "bytes": 139351,
+          "sha256": "0cfed9532315c05d1c214f4a548ece38d79c0bef5b60c0662e057b5e4ca88ee4",
+          "bytes": 139586,
           "role": "helplines"
         },
         {
           "url": "https://parbhani.gov.in/en/notice_category/announcements/",
-          "sha256": "4c21e2c8452dd2f4aea38d50ed630a5df349ac509bafcdc4035906db1e0287a7",
-          "bytes": 159042,
+          "sha256": "9aaa71cc48f37ef31f9c5e38b9bfcd792d2e8eb9610e8804b4033d9f65ed46c7",
+          "bytes": 159277,
           "role": "notices-archive"
         }
       ],
-      "helplinesCheckedAt": "2026-12-15T13:07:19.532698Z",
-      "noticesCheckedAt": "2026-12-15T13:07:19.532698Z"
+      "helplinesCheckedAt": "2026-12-16T06:50:04.231650Z",
+      "noticesCheckedAt": "2026-12-16T06:50:04.231650Z"
     },
     {
       "districtCode": "490",
       "districtName": "Pune",
       "website": "https://pune.gov.in/",
-      "checkedAt": "2026-12-15T13:07:19.532698Z",
-      "lastAttemptAt": "2026-12-15T13:07:19.532698Z",
+      "checkedAt": "2026-12-16T06:50:04.231650Z",
+      "lastAttemptAt": "2026-12-16T06:50:04.231650Z",
       "status": "checked",
       "helplines": [
         {
@@ -2810,7 +2730,7 @@
           "number": "1077",
           "numberPublished": "१०७७",
           "sourceUrl": "https://pune.gov.in/",
-          "checkedAt": "2026-12-15T13:07:19.532698Z",
+          "checkedAt": "2026-12-16T06:50:04.231650Z",
           "verification": "published-on-official-site",
           "operationallyTested": false
         }
@@ -2834,7 +2754,7 @@
           "language": "mr",
           "kind": "official-notice",
           "legalStatus": "not-assessed",
-          "checkedAt": "2026-12-15T13:07:19.532698Z",
+          "checkedAt": "2026-12-16T06:50:04.231650Z",
           "dateStatus": "dated",
           "listingPeriodStatus": "open-or-unspecified"
         }
@@ -2843,7 +2763,7 @@
       "sources": [
         {
           "url": "https://pune.gov.in/",
-          "sha256": "4d39faccb90b53a622f468adca7f3ccfa991ca3a1f69a7a90a8fab6bc80be2a7",
+          "sha256": "e283b8ac3845eb524f542e53e88cf5b5f67d0b6cac7e150fe7b2d0fb63db9d32",
           "bytes": 251542,
           "role": "district-home"
         },
@@ -2866,15 +2786,15 @@
           "role": "notice-detail"
         }
       ],
-      "helplinesCheckedAt": "2026-12-15T13:07:19.532698Z",
-      "noticesCheckedAt": "2026-12-15T13:07:19.532698Z"
+      "helplinesCheckedAt": "2026-12-16T06:50:04.231650Z",
+      "noticesCheckedAt": "2026-12-16T06:50:04.231650Z"
     },
     {
       "districtCode": "491",
       "districtName": "Raigad",
       "website": "https://raigad.gov.in/en/",
-      "checkedAt": "2026-12-15T13:07:19.532698Z",
-      "lastAttemptAt": "2026-12-15T13:07:19.532698Z",
+      "checkedAt": "2026-12-16T06:50:04.231650Z",
+      "lastAttemptAt": "2026-12-16T06:50:04.231650Z",
       "status": "checked",
       "helplines": [
         {
@@ -2882,7 +2802,7 @@
           "number": "108",
           "numberPublished": "108",
           "sourceUrl": "https://raigad.gov.in/en/helpline/",
-          "checkedAt": "2026-12-15T13:07:19.532698Z",
+          "checkedAt": "2026-12-16T06:50:04.231650Z",
           "verification": "published-on-official-site",
           "operationallyTested": false
         },
@@ -2891,7 +2811,7 @@
           "number": "1077",
           "numberPublished": "1077",
           "sourceUrl": "https://raigad.gov.in/en/helpline/",
-          "checkedAt": "2026-12-15T13:07:19.532698Z",
+          "checkedAt": "2026-12-16T06:50:04.231650Z",
           "verification": "published-on-official-site",
           "operationallyTested": false
         },
@@ -2900,7 +2820,7 @@
           "number": "1554",
           "numberPublished": "1554",
           "sourceUrl": "https://raigad.gov.in/en/helpline/",
-          "checkedAt": "2026-12-15T13:07:19.532698Z",
+          "checkedAt": "2026-12-16T06:50:04.231650Z",
           "verification": "published-on-official-site",
           "operationallyTested": false
         }
@@ -2927,16 +2847,16 @@
           "role": "notices-archive"
         }
       ],
-      "helplinesCheckedAt": "2026-12-15T13:07:19.532698Z",
-      "noticesCheckedAt": "2026-12-15T13:07:19.532698Z",
+      "helplinesCheckedAt": "2026-12-16T06:50:04.231650Z",
+      "noticesCheckedAt": "2026-12-16T06:50:04.231650Z",
       "noticesStatus": "no-matching-items-in-checked-pages"
     },
     {
       "districtCode": "492",
       "districtName": "Ratnagiri",
       "website": "https://ratnagiri.gov.in/",
-      "checkedAt": "2026-12-15T13:07:19.532698Z",
-      "lastAttemptAt": "2026-12-15T13:07:19.532698Z",
+      "checkedAt": "2026-12-16T06:50:04.231650Z",
+      "lastAttemptAt": "2026-12-16T06:50:04.231650Z",
       "status": "checked",
       "helplines": [
         {
@@ -2944,7 +2864,7 @@
           "number": "02352222233",
           "numberPublished": "02352222233",
           "sourceUrl": "https://ratnagiri.gov.in/",
-          "checkedAt": "2026-12-15T13:07:19.532698Z",
+          "checkedAt": "2026-12-16T06:50:04.231650Z",
           "verification": "published-on-official-site",
           "operationallyTested": false
         },
@@ -2953,7 +2873,7 @@
           "number": "155300",
           "numberPublished": "155300",
           "sourceUrl": "https://ratnagiri.gov.in/",
-          "checkedAt": "2026-12-15T13:07:19.532698Z",
+          "checkedAt": "2026-12-16T06:50:04.231650Z",
           "verification": "published-on-official-site",
           "operationallyTested": false
         },
@@ -2962,7 +2882,7 @@
           "number": "1070",
           "numberPublished": "1070",
           "sourceUrl": "https://ratnagiri.gov.in/",
-          "checkedAt": "2026-12-15T13:07:19.532698Z",
+          "checkedAt": "2026-12-16T06:50:04.231650Z",
           "verification": "published-on-official-site",
           "operationallyTested": false
         },
@@ -2971,7 +2891,7 @@
           "number": "02222027990",
           "numberPublished": "02222027990",
           "sourceUrl": "https://ratnagiri.gov.in/",
-          "checkedAt": "2026-12-15T13:07:19.532698Z",
+          "checkedAt": "2026-12-16T06:50:04.231650Z",
           "verification": "published-on-official-site",
           "operationallyTested": false
         },
@@ -2980,7 +2900,7 @@
           "number": "02352226248",
           "numberPublished": "02352226248",
           "sourceUrl": "https://ratnagiri.gov.in/",
-          "checkedAt": "2026-12-15T13:07:19.532698Z",
+          "checkedAt": "2026-12-16T06:50:04.231650Z",
           "verification": "published-on-official-site",
           "operationallyTested": false
         }
@@ -3005,7 +2925,7 @@
           "language": "en",
           "kind": "official-notice",
           "legalStatus": "not-assessed",
-          "checkedAt": "2026-12-15T13:07:19.532698Z",
+          "checkedAt": "2026-12-16T06:50:04.231650Z",
           "dateStatus": "dated",
           "listingPeriodStatus": "ended"
         }
@@ -3014,8 +2934,8 @@
       "sources": [
         {
           "url": "https://ratnagiri.gov.in/",
-          "sha256": "802069b73545bbf4b00327093b8fb165287660a88a1d45396a38930add9ca0dd",
-          "bytes": 205716,
+          "sha256": "c225ae93039802ffa6d56ac024e8e8daee0c9021dc8a59f5ffb17fe428f8baa8",
+          "bytes": 204819,
           "role": "district-home"
         },
         {
@@ -3031,15 +2951,15 @@
           "role": "notices-archive"
         }
       ],
-      "helplinesCheckedAt": "2026-12-15T13:07:19.532698Z",
-      "noticesCheckedAt": "2026-12-15T13:07:19.532698Z"
+      "helplinesCheckedAt": "2026-12-16T06:50:04.231650Z",
+      "noticesCheckedAt": "2026-12-16T06:50:04.231650Z"
     },
     {
       "districtCode": "493",
       "districtName": "Sangli",
       "website": "https://sangli.nic.in/",
-      "checkedAt": "2026-12-15T13:07:19.532698Z",
-      "lastAttemptAt": "2026-12-15T13:07:19.532698Z",
+      "checkedAt": "2026-12-16T06:50:04.231650Z",
+      "lastAttemptAt": "2026-12-16T06:50:04.231650Z",
       "status": "checked",
       "helplines": [
         {
@@ -3047,7 +2967,7 @@
           "number": "0233-2600500",
           "numberPublished": "०२३३-२६००५००",
           "sourceUrl": "https://sangli.nic.in/",
-          "checkedAt": "2026-12-15T13:07:19.532698Z",
+          "checkedAt": "2026-12-16T06:50:04.231650Z",
           "verification": "published-on-official-site",
           "operationallyTested": false
         },
@@ -3056,7 +2976,7 @@
           "number": "155300",
           "numberPublished": "१५५३००",
           "sourceUrl": "https://sangli.nic.in/",
-          "checkedAt": "2026-12-15T13:07:19.532698Z",
+          "checkedAt": "2026-12-16T06:50:04.231650Z",
           "verification": "published-on-official-site",
           "operationallyTested": false
         },
@@ -3065,7 +2985,7 @@
           "number": "1077",
           "numberPublished": "1077",
           "sourceUrl": "https://sangli.nic.in/en/helpline/",
-          "checkedAt": "2026-12-15T13:07:19.532698Z",
+          "checkedAt": "2026-12-16T06:50:04.231650Z",
           "verification": "published-on-official-site",
           "operationallyTested": false
         }
@@ -3089,7 +3009,7 @@
           "language": "mr",
           "kind": "official-notice",
           "legalStatus": "not-assessed",
-          "checkedAt": "2026-12-15T13:07:19.532698Z",
+          "checkedAt": "2026-12-16T06:50:04.231650Z",
           "dateStatus": "dated",
           "listingPeriodStatus": "open-or-unspecified"
         },
@@ -3111,7 +3031,7 @@
           "language": "mr",
           "kind": "official-notice",
           "legalStatus": "not-assessed",
-          "checkedAt": "2026-12-15T13:07:19.532698Z",
+          "checkedAt": "2026-12-16T06:50:04.231650Z",
           "dateStatus": "dated",
           "listingPeriodStatus": "open-or-unspecified"
         },
@@ -3134,7 +3054,7 @@
           "language": "en",
           "kind": "official-notice",
           "legalStatus": "not-assessed",
-          "checkedAt": "2026-12-15T13:07:19.532698Z",
+          "checkedAt": "2026-12-16T06:50:04.231650Z",
           "dateStatus": "dated",
           "listingPeriodStatus": "open-or-unspecified",
           "alternateTitles": [
@@ -3146,50 +3066,50 @@
       "sources": [
         {
           "url": "https://sangli.nic.in/",
-          "sha256": "176d197844758cf6e468335ad14db07d7079c7708925dbcd9cfb34673194b2ee",
-          "bytes": 216474,
+          "sha256": "c3206872f545d01606dfee95349b3c86643883bb2813a465fbe744481a328e63",
+          "bytes": 216419,
           "role": "district-home"
         },
         {
           "url": "https://sangli.nic.in/en/helpline/",
-          "sha256": "953b10b8f5bf519851c5d900f55ed7d25a154be79ce3af75c2a411d1d24af890",
+          "sha256": "cb6b2c8eda54539cc39c9bf48885a38017faeb6be8916a4cd5285f49f3b4bf4c",
           "bytes": 127891,
           "role": "helplines"
         },
         {
           "url": "https://sangli.nic.in/en/notice_category/announcements/",
-          "sha256": "50f6ae77005f2726e5ac695f731d7bdd73ce93e6fa86d42371ec6f7ff58f143e",
+          "sha256": "a00b7cfaaebfc07e1abbe4d476ad6a459f27118ec512037e6a3ac0bfae99c2e7",
           "bytes": 148980,
           "role": "notices-archive"
         },
         {
           "url": "https://sangli.nic.in/notice/%e0%a4%ae%e0%a5%81%e0%a4%96%e0%a5%8d%e0%a4%af%e0%a4%ae%e0%a4%82%e0%a4%a4%e0%a5%8d%e0%a4%b0%e0%a5%80-%e0%a4%ac%e0%a4%b3%e0%a5%80%e0%a4%b0%e0%a4%be%e0%a4%9c%e0%a4%be-%e0%a4%b6%e0%a5%87%e0%a4%a4/",
-          "sha256": "66f91e8d1d996ad6de6ad4ddea0520435ff43039d1e557b2a943a543c855568f",
+          "sha256": "9e165c37f8af37b4a9fc43412009e1a9f45ae1c140f30446cc110f720a417d86",
           "bytes": 142600,
           "role": "notice-detail"
         },
         {
-          "url": "https://sangli.nic.in/notice/%e0%a4%b8%e0%a4%be%e0%a4%82%e0%a4%97%e0%a4%b2%e0%a5%80-%e0%a4%9c%e0%a4%bf%e0%a4%b2%e0%a5%8d%e0%a4%b9%e0%a4%af%e0%a4%be%e0%a4%a4%e0%a5%80%e0%a4%b2-%e0%a4%ab%e0%a4%b3-%e0%a4%b5-%e0%a4%ad-2/",
-          "sha256": "8ed439697f1c3954f66e822e9ac867d736d6017768f5706cabd1c71710b1f74c",
-          "bytes": 140900,
+          "url": "https://sangli.nic.in/notice/%e0%a4%b8%e0%a4%bf%e0%a4%82%e0%a4%9a%e0%a4%a8-%e0%a4%b5%e0%a4%bf%e0%a4%b9%e0%a5%80%e0%a4%b0-%e0%a4%a6%e0%a5%81%e0%a4%b0%e0%a5%81%e0%a4%b8%e0%a5%8d%e0%a4%a4%e0%a5%80-%e0%a4%b2%e0%a4%be%e0%a4%ad/",
+          "sha256": "8f9b5f798c734792d6d75d16f958432a04f05e8e1142e1ef85cd7ec0d9058e67",
+          "bytes": 140193,
           "role": "notice-detail"
         },
         {
-          "url": "https://sangli.nic.in/notice/%e0%a4%b8%e0%a4%bf%e0%a4%82%e0%a4%9a%e0%a4%a8-%e0%a4%b5%e0%a4%bf%e0%a4%b9%e0%a5%80%e0%a4%b0-%e0%a4%a6%e0%a5%81%e0%a4%b0%e0%a5%81%e0%a4%b8%e0%a5%8d%e0%a4%a4%e0%a5%80-%e0%a4%b2%e0%a4%be%e0%a4%ad/",
-          "sha256": "8f9a7c4659bfd39157c40b5e9d376cc6b9748afb0aab70d53c83a3480ea34b1f",
-          "bytes": 140193,
+          "url": "https://sangli.nic.in/notice/%e0%a4%b8%e0%a4%be%e0%a4%82%e0%a4%97%e0%a4%b2%e0%a5%80-%e0%a4%9c%e0%a4%bf%e0%a4%b2%e0%a5%8d%e0%a4%b9%e0%a4%af%e0%a4%be%e0%a4%a4%e0%a5%80%e0%a4%b2-%e0%a4%ab%e0%a4%b3-%e0%a4%b5-%e0%a4%ad-2/",
+          "sha256": "31536d1b6129c69451d0cae71c8b8c9d1bf3310f86f5a32c32636ba5d4821f4c",
+          "bytes": 140900,
           "role": "notice-detail"
         }
       ],
-      "helplinesCheckedAt": "2026-12-15T13:07:19.532698Z",
-      "noticesCheckedAt": "2026-12-15T13:07:19.532698Z"
+      "helplinesCheckedAt": "2026-12-16T06:50:04.231650Z",
+      "noticesCheckedAt": "2026-12-16T06:50:04.231650Z"
     },
     {
       "districtCode": "494",
       "districtName": "Satara",
       "website": "https://www.satara.gov.in/en/",
-      "checkedAt": "2026-12-15T13:07:19.532698Z",
-      "lastAttemptAt": "2026-12-15T13:07:19.532698Z",
+      "checkedAt": "2026-12-16T06:50:04.231650Z",
+      "lastAttemptAt": "2026-12-16T06:50:04.231650Z",
       "status": "checked",
       "helplines": [
         {
@@ -3197,7 +3117,7 @@
           "number": "155300",
           "numberPublished": "155300",
           "sourceUrl": "https://www.satara.gov.in/en/",
-          "checkedAt": "2026-12-15T13:07:19.532698Z",
+          "checkedAt": "2026-12-16T06:50:04.231650Z",
           "verification": "published-on-official-site",
           "operationallyTested": false
         }
@@ -3222,7 +3142,7 @@
           "language": "en",
           "kind": "official-notice",
           "legalStatus": "not-assessed",
-          "checkedAt": "2026-12-15T13:07:19.532698Z",
+          "checkedAt": "2026-12-16T06:50:04.231650Z",
           "dateStatus": "dated",
           "listingPeriodStatus": "open-or-unspecified"
         },
@@ -3245,7 +3165,7 @@
           "language": "en",
           "kind": "official-notice",
           "legalStatus": "not-assessed",
-          "checkedAt": "2026-12-15T13:07:19.532698Z",
+          "checkedAt": "2026-12-16T06:50:04.231650Z",
           "dateStatus": "dated",
           "listingPeriodStatus": "open-or-unspecified"
         }
@@ -3283,15 +3203,15 @@
           "role": "notice-detail"
         }
       ],
-      "helplinesCheckedAt": "2026-12-15T13:07:19.532698Z",
-      "noticesCheckedAt": "2026-12-15T13:07:19.532698Z"
+      "helplinesCheckedAt": "2026-12-16T06:50:04.231650Z",
+      "noticesCheckedAt": "2026-12-16T06:50:04.231650Z"
     },
     {
       "districtCode": "495",
       "districtName": "Sindhudurg",
       "website": "https://sindhudurg.nic.in/en/",
-      "checkedAt": "2026-12-15T13:07:19.532698Z",
-      "lastAttemptAt": "2026-12-15T13:07:19.532698Z",
+      "checkedAt": "2026-12-16T06:50:04.231650Z",
+      "lastAttemptAt": "2026-12-16T06:50:04.231650Z",
       "status": "checked",
       "helplines": [
         {
@@ -3299,7 +3219,7 @@
           "number": "02362-228847",
           "numberPublished": "02362-228847",
           "sourceUrl": "https://sindhudurg.nic.in/en/",
-          "checkedAt": "2026-12-15T13:07:19.532698Z",
+          "checkedAt": "2026-12-16T06:50:04.231650Z",
           "verification": "published-on-official-site",
           "operationallyTested": false
         },
@@ -3308,7 +3228,7 @@
           "number": "02362-228844",
           "numberPublished": "02362-228844",
           "sourceUrl": "https://sindhudurg.nic.in/en/helpline/",
-          "checkedAt": "2026-12-15T13:07:19.532698Z",
+          "checkedAt": "2026-12-16T06:50:04.231650Z",
           "verification": "published-on-official-site",
           "operationallyTested": false
         },
@@ -3317,7 +3237,7 @@
           "number": "02362-228855",
           "numberPublished": "02362-228855",
           "sourceUrl": "https://sindhudurg.nic.in/en/helpline/",
-          "checkedAt": "2026-12-15T13:07:19.532698Z",
+          "checkedAt": "2026-12-16T06:50:04.231650Z",
           "verification": "published-on-official-site",
           "operationallyTested": false
         },
@@ -3326,7 +3246,7 @@
           "number": "02362-228845",
           "numberPublished": "02362-228845",
           "sourceUrl": "https://sindhudurg.nic.in/en/helpline/",
-          "checkedAt": "2026-12-15T13:07:19.532698Z",
+          "checkedAt": "2026-12-16T06:50:04.231650Z",
           "verification": "published-on-official-site",
           "operationallyTested": false
         }
@@ -3353,16 +3273,16 @@
           "role": "notices-archive"
         }
       ],
-      "helplinesCheckedAt": "2026-12-15T13:07:19.532698Z",
-      "noticesCheckedAt": "2026-12-15T13:07:19.532698Z",
+      "helplinesCheckedAt": "2026-12-16T06:50:04.231650Z",
+      "noticesCheckedAt": "2026-12-16T06:50:04.231650Z",
       "noticesStatus": "no-matching-items-in-checked-pages"
     },
     {
       "districtCode": "496",
       "districtName": "Solapur",
       "website": "https://solapur.gov.in/en/",
-      "checkedAt": "2026-12-15T13:07:19.532698Z",
-      "lastAttemptAt": "2026-12-15T13:07:19.532698Z",
+      "checkedAt": "2026-12-16T06:50:04.231650Z",
+      "lastAttemptAt": "2026-12-16T06:50:04.231650Z",
       "status": "checked",
       "helplines": [
         {
@@ -3370,7 +3290,7 @@
           "number": "155300",
           "numberPublished": "155300",
           "sourceUrl": "https://solapur.gov.in/en/",
-          "checkedAt": "2026-12-15T13:07:19.532698Z",
+          "checkedAt": "2026-12-16T06:50:04.231650Z",
           "verification": "published-on-official-site",
           "operationallyTested": false
         }
@@ -3395,7 +3315,7 @@
           "language": "en",
           "kind": "official-notice",
           "legalStatus": "not-assessed",
-          "checkedAt": "2026-12-15T13:07:19.532698Z",
+          "checkedAt": "2026-12-16T06:50:04.231650Z",
           "dateStatus": "dated",
           "listingPeriodStatus": "open-or-unspecified"
         }
@@ -3427,15 +3347,15 @@
           "role": "notice-detail"
         }
       ],
-      "helplinesCheckedAt": "2026-12-15T13:07:19.532698Z",
-      "noticesCheckedAt": "2026-12-15T13:07:19.532698Z"
+      "helplinesCheckedAt": "2026-12-16T06:50:04.231650Z",
+      "noticesCheckedAt": "2026-12-16T06:50:04.231650Z"
     },
     {
       "districtCode": "497",
       "districtName": "Thane",
       "website": "https://thane.nic.in/",
-      "checkedAt": "2026-12-15T13:07:19.532698Z",
-      "lastAttemptAt": "2026-12-15T13:07:19.532698Z",
+      "checkedAt": "2026-12-16T06:50:04.231650Z",
+      "lastAttemptAt": "2026-12-16T06:50:04.231650Z",
       "status": "checked",
       "helplines": [
         {
@@ -3443,7 +3363,7 @@
           "number": "1070",
           "numberPublished": "1070",
           "sourceUrl": "https://thane.nic.in/en/helpline/",
-          "checkedAt": "2026-12-15T13:07:19.532698Z",
+          "checkedAt": "2026-12-16T06:50:04.231650Z",
           "verification": "published-on-official-site",
           "operationallyTested": false
         }
@@ -3468,7 +3388,7 @@
           "language": "mr",
           "kind": "official-notice",
           "legalStatus": "not-assessed",
-          "checkedAt": "2026-12-15T13:07:19.532698Z",
+          "checkedAt": "2026-12-16T06:50:04.231650Z",
           "dateStatus": "dated",
           "listingPeriodStatus": "open-or-unspecified"
         }
@@ -3477,7 +3397,7 @@
       "sources": [
         {
           "url": "https://thane.nic.in/",
-          "sha256": "1306b3202c478c36e353b783e683420a00c088b93ec52a24f7827b06693fff36",
+          "sha256": "d8ae2a696a38cbd695e655a9b039eacf1da0a7025d2345b22314f549550daa1f",
           "bytes": 200020,
           "role": "district-home"
         },
@@ -3500,15 +3420,15 @@
           "role": "notice-detail"
         }
       ],
-      "helplinesCheckedAt": "2026-12-15T13:07:19.532698Z",
-      "noticesCheckedAt": "2026-12-15T13:07:19.532698Z"
+      "helplinesCheckedAt": "2026-12-16T06:50:04.231650Z",
+      "noticesCheckedAt": "2026-12-16T06:50:04.231650Z"
     },
     {
       "districtCode": "498",
       "districtName": "Wardha",
       "website": "https://wardha.gov.in/en/",
-      "checkedAt": "2026-12-15T13:07:19.532698Z",
-      "lastAttemptAt": "2026-12-15T13:07:19.532698Z",
+      "checkedAt": "2026-12-16T06:50:04.231650Z",
+      "lastAttemptAt": "2026-12-16T06:50:04.231650Z",
       "status": "checked",
       "helplines": [
         {
@@ -3516,7 +3436,7 @@
           "number": "07152-243446",
           "numberPublished": "07152-243446",
           "sourceUrl": "https://wardha.gov.in/en/",
-          "checkedAt": "2026-12-15T13:07:19.532698Z",
+          "checkedAt": "2026-12-16T06:50:04.231650Z",
           "verification": "published-on-official-site",
           "operationallyTested": false
         },
@@ -3525,7 +3445,7 @@
           "number": "1077",
           "numberPublished": "1077",
           "sourceUrl": "https://wardha.gov.in/en/",
-          "checkedAt": "2026-12-15T13:07:19.532698Z",
+          "checkedAt": "2026-12-16T06:50:04.231650Z",
           "verification": "published-on-official-site",
           "operationallyTested": false
         },
@@ -3534,7 +3454,7 @@
           "number": "07152-240872",
           "numberPublished": "07152-240872",
           "sourceUrl": "https://wardha.gov.in/en/helpline/",
-          "checkedAt": "2026-12-15T13:07:19.532698Z",
+          "checkedAt": "2026-12-16T06:50:04.231650Z",
           "verification": "published-on-official-site",
           "operationallyTested": false
         },
@@ -3543,7 +3463,7 @@
           "number": "07152-243466",
           "numberPublished": "07152-243466",
           "sourceUrl": "https://wardha.gov.in/en/helpline/",
-          "checkedAt": "2026-12-15T13:07:19.532698Z",
+          "checkedAt": "2026-12-16T06:50:04.231650Z",
           "verification": "published-on-official-site",
           "operationallyTested": false
         }
@@ -3553,8 +3473,8 @@
       "sources": [
         {
           "url": "https://wardha.gov.in/en/",
-          "sha256": "c9a6d25de31cc528aacc57bed8f4b3be7e13912e5a3eb981d4c7a5595d53a249",
-          "bytes": 225808,
+          "sha256": "6a9b3b10c719d9ac29b5fdfcdcbaac51a4db3a5b680d4c189de45c6d77b667ca",
+          "bytes": 224900,
           "role": "district-home"
         },
         {
@@ -3570,16 +3490,16 @@
           "role": "notices-archive"
         }
       ],
-      "helplinesCheckedAt": "2026-12-15T13:07:19.532698Z",
-      "noticesCheckedAt": "2026-12-15T13:07:19.532698Z",
+      "helplinesCheckedAt": "2026-12-16T06:50:04.231650Z",
+      "noticesCheckedAt": "2026-12-16T06:50:04.231650Z",
       "noticesStatus": "no-matching-items-in-checked-pages"
     },
     {
       "districtCode": "499",
       "districtName": "Washim",
       "website": "https://washim.gov.in/en/",
-      "checkedAt": "2026-12-15T13:07:19.532698Z",
-      "lastAttemptAt": "2026-12-15T13:07:19.532698Z",
+      "checkedAt": "2026-12-16T06:50:04.231650Z",
+      "lastAttemptAt": "2026-12-16T06:50:04.231650Z",
       "status": "checked",
       "helplines": [
         {
@@ -3587,7 +3507,7 @@
           "number": "155300",
           "numberPublished": "155300",
           "sourceUrl": "https://washim.gov.in/en/",
-          "checkedAt": "2026-12-15T13:07:19.532698Z",
+          "checkedAt": "2026-12-16T06:50:04.231650Z",
           "verification": "published-on-official-site",
           "operationallyTested": false
         },
@@ -3596,7 +3516,7 @@
           "number": "108",
           "numberPublished": "108",
           "sourceUrl": "https://washim.gov.in/en/helpline-2/",
-          "checkedAt": "2026-12-15T13:07:19.532698Z",
+          "checkedAt": "2026-12-16T06:50:04.231650Z",
           "verification": "published-on-official-site",
           "operationallyTested": false
         },
@@ -3605,7 +3525,7 @@
           "number": "1077",
           "numberPublished": "1077",
           "sourceUrl": "https://washim.gov.in/en/helpline-2/",
-          "checkedAt": "2026-12-15T13:07:19.532698Z",
+          "checkedAt": "2026-12-16T06:50:04.231650Z",
           "verification": "published-on-official-site",
           "operationallyTested": false
         },
@@ -3614,7 +3534,7 @@
           "number": "1554",
           "numberPublished": "1554",
           "sourceUrl": "https://washim.gov.in/en/helpline-2/",
-          "checkedAt": "2026-12-15T13:07:19.532698Z",
+          "checkedAt": "2026-12-16T06:50:04.231650Z",
           "verification": "published-on-official-site",
           "operationallyTested": false
         }
@@ -3639,7 +3559,7 @@
           "language": "en",
           "kind": "official-notice",
           "legalStatus": "not-assessed",
-          "checkedAt": "2026-12-15T13:07:19.532698Z",
+          "checkedAt": "2026-12-16T06:50:04.231650Z",
           "dateStatus": "dated",
           "listingPeriodStatus": "open-or-unspecified"
         },
@@ -3662,7 +3582,7 @@
           "language": "en",
           "kind": "official-notice",
           "legalStatus": "not-assessed",
-          "checkedAt": "2026-12-15T13:07:19.532698Z",
+          "checkedAt": "2026-12-16T06:50:04.231650Z",
           "dateStatus": "dated",
           "listingPeriodStatus": "open-or-unspecified"
         },
@@ -3685,7 +3605,7 @@
           "language": "en",
           "kind": "official-notice",
           "legalStatus": "not-assessed",
-          "checkedAt": "2026-12-15T13:07:19.532698Z",
+          "checkedAt": "2026-12-16T06:50:04.231650Z",
           "dateStatus": "dated",
           "listingPeriodStatus": "open-or-unspecified"
         },
@@ -3708,7 +3628,7 @@
           "language": "en",
           "kind": "official-notice",
           "legalStatus": "not-assessed",
-          "checkedAt": "2026-12-15T13:07:19.532698Z",
+          "checkedAt": "2026-12-16T06:50:04.231650Z",
           "dateStatus": "dated",
           "listingPeriodStatus": "open-or-unspecified"
         },
@@ -3731,7 +3651,7 @@
           "language": "en",
           "kind": "official-notice",
           "legalStatus": "not-assessed",
-          "checkedAt": "2026-12-15T13:07:19.532698Z",
+          "checkedAt": "2026-12-16T06:50:04.231650Z",
           "dateStatus": "dated",
           "listingPeriodStatus": "open-or-unspecified"
         },
@@ -3754,7 +3674,7 @@
           "language": "en",
           "kind": "official-notice",
           "legalStatus": "not-assessed",
-          "checkedAt": "2026-12-15T13:07:19.532698Z",
+          "checkedAt": "2026-12-16T06:50:04.231650Z",
           "dateStatus": "dated",
           "listingPeriodStatus": "open-or-unspecified"
         },
@@ -3777,7 +3697,7 @@
           "language": "en",
           "kind": "official-notice",
           "legalStatus": "not-assessed",
-          "checkedAt": "2026-12-15T13:07:19.532698Z",
+          "checkedAt": "2026-12-16T06:50:04.231650Z",
           "dateStatus": "dated",
           "listingPeriodStatus": "open-or-unspecified"
         }
@@ -3803,15 +3723,15 @@
           "role": "notices-archive"
         }
       ],
-      "helplinesCheckedAt": "2026-12-15T13:07:19.532698Z",
-      "noticesCheckedAt": "2026-12-15T13:07:19.532698Z"
+      "helplinesCheckedAt": "2026-12-16T06:50:04.231650Z",
+      "noticesCheckedAt": "2026-12-16T06:50:04.231650Z"
     },
     {
       "districtCode": "500",
       "districtName": "Yavatmal",
       "website": "https://yavatmal.gov.in/en/",
-      "checkedAt": "2026-12-15T13:07:19.532698Z",
-      "lastAttemptAt": "2026-12-15T13:07:19.532698Z",
+      "checkedAt": "2026-12-16T06:50:04.231650Z",
+      "lastAttemptAt": "2026-12-16T06:50:04.231650Z",
       "status": "checked",
       "helplines": [
         {
@@ -3819,7 +3739,7 @@
           "number": "07232-240720",
           "numberPublished": "07232-240720",
           "sourceUrl": "https://yavatmal.gov.in/en/",
-          "checkedAt": "2026-12-15T13:07:19.532698Z",
+          "checkedAt": "2026-12-16T06:50:04.231650Z",
           "verification": "published-on-official-site",
           "operationallyTested": false
         }
@@ -3844,7 +3764,7 @@
           "language": "en",
           "kind": "official-notice",
           "legalStatus": "not-assessed",
-          "checkedAt": "2026-12-15T13:07:19.532698Z",
+          "checkedAt": "2026-12-16T06:50:04.231650Z",
           "dateStatus": "dated",
           "listingPeriodStatus": "open-or-unspecified"
         },
@@ -3867,7 +3787,7 @@
           "language": "en",
           "kind": "official-notice",
           "legalStatus": "not-assessed",
-          "checkedAt": "2026-12-15T13:07:19.532698Z",
+          "checkedAt": "2026-12-16T06:50:04.231650Z",
           "dateStatus": "dated",
           "listingPeriodStatus": "open-or-unspecified"
         },
@@ -3890,7 +3810,7 @@
           "language": "en",
           "kind": "official-notice",
           "legalStatus": "not-assessed",
-          "checkedAt": "2026-12-15T13:07:19.532698Z",
+          "checkedAt": "2026-12-16T06:50:04.231650Z",
           "dateStatus": "dated",
           "listingPeriodStatus": "open-or-unspecified"
         }
@@ -3922,15 +3842,15 @@
           "role": "notice-detail"
         }
       ],
-      "helplinesCheckedAt": "2026-12-15T13:07:19.532698Z",
-      "noticesCheckedAt": "2026-12-15T13:07:19.532698Z"
+      "helplinesCheckedAt": "2026-12-16T06:50:04.231650Z",
+      "noticesCheckedAt": "2026-12-16T06:50:04.231650Z"
     },
     {
       "districtCode": "665",
       "districtName": "Palghar",
       "website": "https://palghar.gov.in/",
-      "checkedAt": "2026-12-15T13:07:19.532698Z",
-      "lastAttemptAt": "2026-12-15T13:07:19.532698Z",
+      "checkedAt": "2026-12-16T06:50:04.231650Z",
+      "lastAttemptAt": "2026-12-16T06:50:04.231650Z",
       "status": "checked",
       "helplines": [
         {
@@ -3938,7 +3858,7 @@
           "number": "155300",
           "numberPublished": "155300",
           "sourceUrl": "https://palghar.gov.in/",
-          "checkedAt": "2026-12-15T13:07:19.532698Z",
+          "checkedAt": "2026-12-16T06:50:04.231650Z",
           "verification": "published-on-official-site",
           "operationallyTested": false
         },
@@ -3947,7 +3867,7 @@
           "number": "1077",
           "numberPublished": "1077",
           "sourceUrl": "https://palghar.gov.in/",
-          "checkedAt": "2026-12-15T13:07:19.532698Z",
+          "checkedAt": "2026-12-16T06:50:04.231650Z",
           "verification": "published-on-official-site",
           "operationallyTested": false
         }
@@ -3957,25 +3877,25 @@
       "sources": [
         {
           "url": "https://palghar.gov.in/",
-          "sha256": "c791e4699dc1d55405036d88184961692120c8bc899fa66e226a62a74e5be410",
-          "bytes": 222047,
+          "sha256": "066a60e93622a299b5cb8753cf39725ced8d0fa455560e3acdd128c81cd0653c",
+          "bytes": 221664,
           "role": "district-home"
         },
         {
           "url": "https://palghar.gov.in/en/helpline/",
-          "sha256": "586a8177a0a1b632e89062452d7fffa9594afd01bfc7a65aa3460f60fc54643e",
+          "sha256": "dc4b0a4f1c3911af7714d1998bb41850f1a2898b9615110dc14bd5a6e35bb0c0",
           "bytes": 133488,
           "role": "helplines"
         },
         {
           "url": "https://palghar.gov.in/en/notice_category/announcements/",
-          "sha256": "a0748ac13e153689548f0dd954aded082601379d82e110c4801972d05d843673",
+          "sha256": "1e051f17bb22323d7e5c140ff23c577f58217fd8cd62ce4a140b84c101ff8d8e",
           "bytes": 129291,
           "role": "notices-archive"
         }
       ],
-      "helplinesCheckedAt": "2026-12-15T13:07:19.532698Z",
-      "noticesCheckedAt": "2026-12-15T13:07:19.532698Z",
+      "helplinesCheckedAt": "2026-12-16T06:50:04.231650Z",
+      "noticesCheckedAt": "2026-12-16T06:50:04.231650Z",
       "noticesStatus": "no-matching-items-in-checked-pages"
     }
   ]
