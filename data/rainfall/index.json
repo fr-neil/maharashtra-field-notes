@@ -5,13 +5,13 @@
     "publisher": "India Meteorological Department (IMD), Ministry of Earth Sciences",
     "sourcePage": "https://mausam.imd.gov.in/imd_latest/contents/rainfall_statistics_3.php",
     "sourceDocumentUrl": "https://mausam.imd.gov.in/Rainfall/DISTRICT_RAINFALL_DISTRIBUTION_COUNTRY_INDIA_cd.pdf",
-    "localDocumentUrl": "/data/rainfall/imd-district-rainfall-2026-12-19.pdf",
-    "reportDay": "2026-12-19",
+    "localDocumentUrl": "/data/rainfall/imd-district-rainfall-2026-12-20.pdf",
+    "reportDay": "2026-12-20",
     "periodStart": "2026-10-01",
-    "periodEnd": "2026-12-19",
-    "retrievedAt": "2026-12-19T19:57:20+00:00",
-    "sha256": "1ebcc3a6729567aa4c008ae736fa8c38787581f9f2ce7eb718a988ebdd8224b3",
-    "bytes": 2985325,
+    "periodEnd": "2026-12-20",
+    "retrievedAt": "2026-12-20T17:53:24+00:00",
+    "sha256": "98a457b5c5e64043ee3a1d3e4cc5fb3be72e89028ebc8511ebc3cbe407521e71",
+    "bytes": 2984936,
     "recordCount": 36,
     "coverage": "All 36 Maharashtra districts as aggregated by IMD; district averages, not village or field rainfall",
     "extractionMethod": "pdftotext -raw text of IMD's machine-generated PDF; rows checked against page images on first import",
@@ -68,7 +68,7 @@
     },
     "period": {
       "actualMm": 6.1,
-      "normalMm": 95.2,
+      "normalMm": 95.3,
       "departurePercent": -94,
       "category": "LD"
     }
@@ -85,13 +85,13 @@
       "subdivision": "MADHYA MAHARASHTRA",
       "day": {
         "actualMm": 0.0,
-        "normalMm": 0.2,
+        "normalMm": 0.1,
         "departurePercent": -100,
         "category": "NR"
       },
       "period": {
         "actualMm": 4.7,
-        "normalMm": 100.1,
+        "normalMm": 100.2,
         "departurePercent": -95,
         "category": "LD"
       }
@@ -102,7 +102,7 @@
       "subdivision": "VIDARBHA",
       "day": {
         "actualMm": 0.0,
-        "normalMm": 0.6,
+        "normalMm": 0.0,
         "departurePercent": -100,
         "category": "NR"
       },
@@ -119,7 +119,7 @@
       "subdivision": "VIDARBHA",
       "day": {
         "actualMm": 0.0,
-        "normalMm": 0.3,
+        "normalMm": 0.0,
         "departurePercent": -100,
         "category": "NR"
       },
@@ -136,7 +136,7 @@
       "subdivision": "MARATHWADA",
       "day": {
         "actualMm": 0.0,
-        "normalMm": 0.2,
+        "normalMm": 0.0,
         "departurePercent": -100,
         "category": "NR"
       },
@@ -153,7 +153,7 @@
       "subdivision": "MARATHWADA",
       "day": {
         "actualMm": 0.0,
-        "normalMm": 0.1,
+        "normalMm": 0.0,
         "departurePercent": -100,
         "category": "NR"
       },
@@ -170,13 +170,13 @@
       "subdivision": "VIDARBHA",
       "day": {
         "actualMm": 0.0,
-        "normalMm": 0.0,
+        "normalMm": 0.2,
         "departurePercent": -100,
         "category": "NR"
       },
       "period": {
         "actualMm": 2.0,
-        "normalMm": 69.6,
+        "normalMm": 69.8,
         "departurePercent": -97,
         "category": "LD"
       }
@@ -187,7 +187,7 @@
       "subdivision": "VIDARBHA",
       "day": {
         "actualMm": 0.0,
-        "normalMm": 0.3,
+        "normalMm": 0.0,
         "departurePercent": -100,
         "category": "NR"
       },
@@ -204,7 +204,7 @@
       "subdivision": "VIDARBHA",
       "day": {
         "actualMm": 0.0,
-        "normalMm": 0.1,
+        "normalMm": 0.0,
         "departurePercent": -100,
         "category": "NR"
       },
@@ -227,7 +227,7 @@
       },
       "period": {
         "actualMm": 0.0,
-        "normalMm": 58.3,
+        "normalMm": 58.4,
         "departurePercent": -100,
         "category": "NR"
       }
@@ -255,13 +255,13 @@
       "subdivision": "VIDARBHA",
       "day": {
         "actualMm": 0.0,
-        "normalMm": 0.0,
+        "normalMm": 0.1,
         "departurePercent": -100,
         "category": "NR"
       },
       "period": {
         "actualMm": 12.6,
-        "normalMm": 63.7,
+        "normalMm": 63.8,
         "departurePercent": -80,
         "category": "LD"
       }
@@ -272,7 +272,7 @@
       "subdivision": "MARATHWADA",
       "day": {
         "actualMm": 0.0,
-        "normalMm": 0.2,
+        "normalMm": 0.0,
         "departurePercent": -100,
         "category": "NR"
       },
@@ -289,13 +289,13 @@
       "subdivision": "MADHYA MAHARASHTRA",
       "day": {
         "actualMm": 0.0,
-        "normalMm": 0.2,
+        "normalMm": 0.1,
         "departurePercent": -100,
         "category": "NR"
       },
       "period": {
         "actualMm": 0.0,
-        "normalMm": 65.3,
+        "normalMm": 65.4,
         "departurePercent": -100,
         "category": "NR"
       }
@@ -306,7 +306,7 @@
       "subdivision": "MARATHWADA",
       "day": {
         "actualMm": 0.0,
-        "normalMm": 0.2,
+        "normalMm": 0.0,
         "departurePercent": -100,
         "category": "NR"
       },
@@ -391,13 +391,13 @@
       "subdivision": "VIDARBHA",
       "day": {
         "actualMm": 0.0,
-        "normalMm": 0.0,
+        "normalMm": 0.1,
         "departurePercent": -100,
         "category": "NR"
       },
       "period": {
         "actualMm": 1.6,
-        "normalMm": 70.6,
+        "normalMm": 70.7,
         "departurePercent": -98,
         "category": "LD"
       }
@@ -408,7 +408,7 @@
       "subdivision": "MARATHWADA",
       "day": {
         "actualMm": 0.0,
-        "normalMm": 0.1,
+        "normalMm": 0.0,
         "departurePercent": -100,
         "category": "NR"
       },
@@ -425,13 +425,13 @@
       "subdivision": "MADHYA MAHARASHTRA",
       "day": {
         "actualMm": 0.0,
-        "normalMm": 0.0,
+        "normalMm": 0.2,
         "departurePercent": -100,
         "category": "NR"
       },
       "period": {
         "actualMm": 0.0,
-        "normalMm": 50.2,
+        "normalMm": 50.4,
         "departurePercent": -100,
         "category": "NR"
       }
@@ -442,7 +442,7 @@
       "subdivision": "MADHYA MAHARASHTRA",
       "day": {
         "actualMm": 0.0,
-        "normalMm": 0.1,
+        "normalMm": 0.0,
         "departurePercent": -100,
         "category": "NR"
       },
@@ -476,7 +476,7 @@
       "subdivision": "MARATHWADA",
       "day": {
         "actualMm": 0.0,
-        "normalMm": 0.1,
+        "normalMm": 0.0,
         "departurePercent": -100,
         "category": "NR"
       },
@@ -493,13 +493,13 @@
       "subdivision": "MADHYA MAHARASHTRA",
       "day": {
         "actualMm": 0.0,
-        "normalMm": 0.0,
+        "normalMm": 0.1,
         "departurePercent": -100,
         "category": "NR"
       },
       "period": {
         "actualMm": 25.0,
-        "normalMm": 111.8,
+        "normalMm": 111.9,
         "departurePercent": -78,
         "category": "LD"
       }
@@ -595,13 +595,13 @@
       "subdivision": "MADHYA MAHARASHTRA",
       "day": {
         "actualMm": 0.0,
-        "normalMm": 0.0,
+        "normalMm": 0.1,
         "departurePercent": -100,
         "category": "NR"
       },
       "period": {
         "actualMm": 0.8,
-        "normalMm": 127.2,
+        "normalMm": 127.3,
         "departurePercent": -99,
         "category": "LD"
       }
@@ -629,13 +629,13 @@
       "subdivision": "VIDARBHA",
       "day": {
         "actualMm": 0.0,
-        "normalMm": 0.1,
+        "normalMm": 0.2,
         "departurePercent": -100,
         "category": "NR"
       },
       "period": {
         "actualMm": 0.8,
-        "normalMm": 75.2,
+        "normalMm": 75.4,
         "departurePercent": -99,
         "category": "LD"
       }
@@ -646,7 +646,7 @@
       "subdivision": "VIDARBHA",
       "day": {
         "actualMm": 0.0,
-        "normalMm": 0.1,
+        "normalMm": 0.0,
         "departurePercent": -100,
         "category": "NR"
       },
@@ -663,13 +663,13 @@
       "subdivision": "VIDARBHA",
       "day": {
         "actualMm": 0.0,
-        "normalMm": 0.2,
+        "normalMm": 0.1,
         "departurePercent": -100,
         "category": "NR"
       },
       "period": {
         "actualMm": 1.2,
-        "normalMm": 77.4,
+        "normalMm": 77.5,
         "departurePercent": -98,
         "category": "LD"
       }
