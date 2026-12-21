@@ -1,22 +1,23 @@
 {
-  "updatedAt": "2026-12-20T20:24:05+00:00",
+  "updatedAt": "2026-12-21T21:54:15+00:00",
   "feeds": [
     {
       "id": "rainfall",
-      "status": "ok",
+      "status": "failed",
       "lastSuccessAt": "2026-12-20T20:17:18+00:00",
-      "attemptedAt": "2026-12-20T20:24:05+00:00"
+      "attemptedAt": "2026-12-21T21:54:15+00:00"
     },
     {
       "id": "season",
       "status": "ok",
-      "lastSuccessAt": "2026-12-20T20:23:10+00:00",
-      "attemptedAt": "2026-12-20T20:24:05+00:00"
+      "lastSuccessAt": "2026-12-21T21:52:26+00:00",
+      "attemptedAt": "2026-12-21T21:54:15+00:00"
     },
     {
       "id": "groundwater",
-      "status": "not-due",
-      "lastSuccessAt": "2026-12-14T06:52:18+00:00"
+      "status": "ok",
+      "lastSuccessAt": "2026-12-21T21:53:30+00:00",
+      "attemptedAt": "2026-12-21T21:54:15+00:00"
     },
     {
       "id": "reservoirs",
@@ -26,8 +27,8 @@
     {
       "id": "services",
       "status": "ok",
-      "lastSuccessAt": "2026-12-20T20:23:10.441306Z",
-      "attemptedAt": "2026-12-20T20:24:05+00:00"
+      "lastSuccessAt": "2026-12-21T21:53:30.438223Z",
+      "attemptedAt": "2026-12-21T21:54:15+00:00"
     },
     {
       "id": "villages",
